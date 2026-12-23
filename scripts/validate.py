@@ -9,7 +9,7 @@ from xml.etree import ElementTree as ET
 class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.links=[]; self.h1=0; self.title=0; self.desc=0; self.canonical=[]; self.noindex=False; self.order=[]; self.ids=set();self.duplicates=[]
+        self.links=[]; self.navigation=[]; self.h1=0; self.title=0; self.desc=0; self.canonical=[]; self.noindex=False; self.order=[]; self.ids=set();self.duplicates=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag in ("h1","iframe","header"): self.order.append(tag)
@@ -18,6 +18,8 @@ class Page(HTMLParser):
         if tag=="meta" and a.get("name")=="description" and a.get("content"): self.desc+=1
         if tag=="meta" and a.get("name")=="robots" and "noindex" in a.get("content",""): self.noindex=True
         if tag=="link" and a.get("rel")=="canonical": self.canonical.append(a.get("href"))
+        if tag in ("a","area") and a.get("href"): self.navigation.append(a["href"])
+        if tag=="form" and a.get("action"): self.navigation.append(a["action"])
         if tag=="iframe":
             assert a.get("src","").startswith("https://"),"Game iframe is not HTTPS"
             assert a.get("title") and "allowfullscreen" in a,"Iframe needs title and fullscreen permission"
@@ -42,6 +44,14 @@ def validate(directory, site_url):
         if page.duplicates: errors.append(rel+": duplicate IDs")
         if "iframe" in page.order and not page.order.index("header")<page.order.index("iframe")<page.order.index("h1"): errors.append(rel+": game must follow header and precede H1")
         if rel=="index.html" and "iframe" not in page.order: errors.append("Missing homepage iframe")
+        # All clickable destinations and form submissions must remain internal.
+        # The HTTPS iframe and JSON-LD vocabulary URL are not visitor navigation.
+        for href in page.navigation:
+            dest=urlparse(href)
+            if dest.scheme or dest.netloc:
+                origin=urlparse(url)
+                if (dest.scheme,dest.netloc)!=(origin.scheme,origin.netloc) or not dest.path.startswith(prefix):
+                    errors.append(rel+": outbound destination "+href)
         for href in page.links:
             p=urlparse(href)
             if p.scheme or p.netloc: continue
@@ -59,6 +69,6 @@ def validate(directory, site_url):
     catalog=json.loads((root/"game-catalog.json").read_text())
     if not catalog or any(not (root/(g["path"].removeprefix(prefix))/"index.html").is_file() for g in catalog): errors.append("Invalid game catalog")
     if errors: raise SystemExit("\n".join(errors))
-    print(f"PASS: {len(files)} pages; all internal asset/page links, metadata, canonicals, sitemap and game order validated.")
+    print(f"PASS: {len(files)} pages; all internal asset/page links, metadata, canonicals, sitemap, game order and no outbound links validated.")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("directory",type=Path);p.add_argument("--base-url",required=True);a=p.parse_args();validate(a.directory,a.base_url)

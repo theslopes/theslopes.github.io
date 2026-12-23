@@ -18,6 +18,42 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('visible'), 3000);
   }
   const game = $('game-frame');
+  const stage = $('player-stage');
+  // Fixed-size embeds must be rendered at their true native dimensions.
+  // Scaling the entire document avoids blank side strips and does not crop controls.
+  function fitNativeGame() {
+    if (!game || !stage) return;
+    const width = Number(stage.dataset.nativeWidth);
+    const height = Number(stage.dataset.nativeHeight);
+    if (!(width > 0 && height > 0)) return;
+    const availableWidth = stage.clientWidth;
+    const availableHeight = stage.clientHeight;
+    if (!availableWidth || !availableHeight) return;
+    const scale = Math.min(availableWidth / width, availableHeight / height);
+    const x = (availableWidth - width * scale) / 2;
+    const y = (availableHeight - height * scale) / 2;
+    Object.assign(game.style, {
+      width: width + 'px',
+      height: height + 'px',
+      left: '0',
+      top: '0',
+      right: 'auto',
+      bottom: 'auto',
+      transformOrigin: 'top left',
+      transform: 'translate(' + x + 'px,' + y + 'px) scale(' + scale + ')'
+    });
+  }
+  if (game && stage) {
+    fitNativeGame();
+    game.addEventListener('load', fitNativeGame);
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(fitNativeGame);
+      observer.observe(stage);
+    } else {
+      window.addEventListener('resize', fitNativeGame);
+    }
+    document.addEventListener('fullscreenchange', () => requestAnimationFrame(fitNativeGame));
+  }
   $('reload-game')?.addEventListener('click', () => { game.src = game.src; notify('Reloading game…'); });
   $('fullscreen-game')?.addEventListener('click', async () => {
     try {

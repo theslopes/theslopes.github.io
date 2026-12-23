@@ -21,14 +21,17 @@ def check_data(site, games):
     if len(set(cats)) != len(cats) or not all(map(slug_ok, cats)): raise ValueError("Invalid/duplicate categories")
     if len(set(slugs)) != len(slugs) or not all(map(slug_ok, slugs)): raise ValueError("Invalid/duplicate game slugs")
     if site["homepage"] not in slugs: raise ValueError("Homepage missing")
-    if site.get("contact_email") and not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+",site["contact_email"]): raise ValueError("Invalid contact email")
-    required = ["embed_url","provider","provider_url","seo_title","h1","description","tagline","controls","facts","sections","faqs"]
+    required = ["embed_url","seo_title","h1","description","tagline","controls","facts","sections","faqs"]
     for game in games:
         if game["category"] not in cats: raise ValueError("Unknown game category: "+game["slug"])
         if game["status"] not in ("draft","published"): raise ValueError("Invalid game status")
         if game["status"] == "published":
             if any(not game.get(k) for k in required): raise ValueError("Incomplete published game: "+game["slug"])
-            if not secure_url(game["embed_url"]) or not secure_url(game["provider_url"]): raise ValueError("Published game needs HTTPS URLs")
+            if not secure_url(game["embed_url"]): raise ValueError("Published game needs an HTTPS embed URL")
+            native_width, native_height = game.get("native_width"), game.get("native_height")
+            if native_width is not None or native_height is not None:
+                if not all(type(v) is int and 240 <= v <= 4096 for v in (native_width, native_height)):
+                    raise ValueError("Native player dimensions must both be integers between 240 and 4096")
             if game.get("thumbnail"):
                 image = Path(game["thumbnail"])
                 if image.is_absolute() or ".." in image.parts or not image.parts or image.parts[0] != "assets" or not (ROOT / image).is_file(): raise ValueError("Invalid game thumbnail")
@@ -76,8 +79,7 @@ def build(out: Path, base_url: str | None = None):
         ]
         if schema:
             seo.append('<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")+'</script>')
-        contact_link=('<a href="mailto:'+esc(site["contact_email"])+'">Contact</a>') if site.get("contact_email") else ""
-        page=template("layout.html",language=esc(site["language"]),title=esc(title),description=esc(desc),seo="\n  ".join(seo),base=esc(base),brand=esc(site["name"]),main_class=main_class,body=body,blog_link="",contact_link=contact_link)
+        page=template("layout.html",language=esc(site["language"]),title=esc(title),description=esc(desc),seo="\n  ".join(seo),base=esc(base),brand=esc(site["name"]),main_class=main_class,body=body,blog_link="")
         filename.parent.mkdir(parents=True,exist_ok=True);filename.write_text(page,encoding="utf-8")
         if index: canonical_urls.append(canonical)
     def game_card(g):
@@ -108,8 +110,14 @@ def build(out: Path, base_url: str | None = None):
         controls=''.join('<div class="control-row"><kbd>'+esc(c["keys"])+'</kbd><p>'+esc(c["action"])+'</p></div>' for c in g["controls"])
         facts=''.join('<div><dt>'+esc(f["label"])+'</dt><dd>'+esc(f["value"])+'</dd></div>' for f in g["facts"])
         links=''.join('<a href="'+esc(pathurl(cat_path(c)))+'">'+esc(c["name"])+'<span aria-hidden="true">→</span></a>' for c in cats)
-        body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),provider=esc(g["provider"]),provider_url=esc(g["provider_url"]),slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links)
-        schema={"@context":"https://schema.org","@type":"WebPage","name":g["h1"],"description":g["description"],"url":url+game_path(g),"inLanguage":site["language"],"mainEntity":{"@type":"VideoGame","name":g["name"],"genre":category[g["category"]]["name"],"url":g["provider_url"]}}
+        native_width, native_height = g.get("native_width", 0), g.get("native_height", 0)
+        player_style = ""
+        if native_width and native_height:
+            ratio = native_width / native_height
+            max_width = min(880, round(500 * ratio))
+            player_style = f' style="--player-aspect:{ratio:.8f};--player-max-width:{max_width}px"'
+        body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),player_style=player_style,native_width=native_width,native_height=native_height,frame_width=native_width or 960,frame_height=native_height or 540,slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links)
+        schema={"@context":"https://schema.org","@type":"WebPage","name":g["h1"],"description":g["description"],"url":url+game_path(g),"inLanguage":site["language"],"mainEntity":{"@type":"VideoGame","name":g["name"],"genre":category[g["category"]]["name"]}}
         write_page(game_path(g),g["seo_title"],g["description"],body,main_class="game-main",schema=schema)
     write_page("games/","All browser games | "+site["name"],"Browse our playable browser games.",listing("All games","Choose a game to play in your browser.",cards(published)),index=len(published)>1)
     write_page("categories/","Game categories | "+site["name"],"Browse running, arcade and racing games.",listing("Game categories","Find games by category.",cat_cards()),index=len(published)>1)
@@ -117,8 +125,8 @@ def build(out: Path, base_url: str | None = None):
         rows=[g for g in published if g["category"]==c["slug"]]
         content=cards(rows) if rows else '<p class="empty">Games in this category are in preparation. <a href="'+esc(base)+'">Play Slope while you wait.</a></p>'
         write_page(cat_path(c),c["name"]+" | "+site["name"],c["description"],listing(c["name"],c["description"],content),index=sum(g["slug"]!=home for g in rows)>=1)
-    write_page("about/","About | "+site["name"],"About this independent browser game directory.",listing("About","",text_card("Our website",["This independent site links to and embeds browser games from third-party providers. It offers gameplay information and a simple way to discover games.","Game names and rights belong to their respective owners. This site is not the developer or official publisher of Slope."])),index=False)
-    write_page("privacy/","Privacy | "+site["name"],"How this site uses browser storage and third-party game embeds.",listing("Privacy","",text_card("How this site works",["This version uses browser local storage only to remember games you have marked as favorites. You can remove them using the favorite button or clear your browser site data.","Embedded games are loaded from external providers, which may receive your IP address and browser information and use their own cookies, storage or tracking. Review the game provider’s privacy policy for details. This site does not control third-party game behavior.","The website is hosted on GitHub Pages. The hosting provider may process technical requests and logs under its own privacy practices. This site does not ask you to create an account or provide personal information."])),index=False)
+    write_page("about/","About | "+site["name"],"About this independent browser game directory.",listing("About","",text_card("Our website",["Slope offers browser games, gameplay tips and a convenient way to find games.","The games are embedded; this website is not the developer or official publisher of the games."])),index=False)
+    write_page("privacy/","Privacy | "+site["name"],"How this site uses browser storage and third-party game embeds.",listing("Privacy","",text_card("How this site works",["This version uses browser local storage only to remember games you have marked as favorites. You can remove them using the favorite button or clear your browser site data.","Embedded games are loaded from external providers, which may receive your IP address and browser information and use their own cookies, storage or tracking. Their privacy practices may differ from ours. This site does not control third-party game behavior.","Our hosting service may process technical requests and logs under its own privacy practices. This site does not ask you to create an account or provide personal information."])),index=False)
     write_page("blog/","Guides | "+site["name"],"Gameplay guides are being prepared.",listing("Guides","Gameplay guides are in preparation.",'<a class="empty" href="'+esc(base)+'">Return to Slope →</a>'),index=False)
     write_page("404.html","Page not found | "+site["name"],"This page could not be found.",listing("Page not found","The page may have moved or not exist.",'<a class="empty" href="'+esc(base)+'">Return to the homepage →</a>'),index=False)
     # Canonical, indexable pages only. No fictional last-modified dates.

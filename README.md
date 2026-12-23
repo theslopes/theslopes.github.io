@@ -1,5 +1,5 @@
-# Slope Play — v0.1
-First development milestone: Slope homepage, shared card design, 3 category routes,
+# Slope — v0.2
+Slope homepage, compact native-size player, centered navigation, 3 category routes,
 9 proposed draft games, SEO generation and GitHub Pages deployment.
 
 ## Before you publish
@@ -8,7 +8,7 @@ First development milestone: Slope homepage, shared card design, 3 category rout
 - Confirm you are permitted to embed the Y8 game on this website. The embed URL supplied
   for this project is https://www.y8.com/embed/slope. This package does not reproduce
   or host the game itself.
-- Project branding ("Slope Play"), category choices and draft game choices are provisional.
+- The public website brand is Slope. Category choices and draft game choices are provisional.
 - GitHub Pages is intended for permitted static site use. Review its usage limits and terms,
   especially before commercializing the site.
 - No Google Analytics, ads, accounts, or recently-played tracking are included.
@@ -28,7 +28,7 @@ First development milestone: Slope homepage, shared card design, 3 category rout
    in a text editor, copy its COMPLETE contents, and commit using:
    ci: automate GitHub Pages build and deployment
    Also upload .gitignore if it was hidden (not required by the build).
-6. Open the Actions tab and select Build and deploy Slope Play. If no run starts, choose
+6. Open the Actions tab and select Build and deploy Slope Play (existing workflow name). If no run starts, choose
    Run workflow, select main and click Run workflow. Wait for both build and deploy to pass.
 7. Open Settings > Pages and visit the published website link. The pipeline gets the final
    canonical site address from GitHub; there is no domain value for you to edit.
@@ -58,9 +58,13 @@ data/games.json and any needed images or other changed files, with individual co
 The build automatically creates the game page, category grids, related games, catalog and sitemap.
 Set status to published only after all required fields are complete. Optional thumbnails can use
 authorized images in assets/images (set thumbnail to assets/images/filename.webp).
-To change the site's visible brand: edit data/site.json. An optional real contact_email adds a
-contact link; don't invent one. The blog is intentionally unpublished from navigation until content
-is ready. No code or image of an existing game is recreated; third-party content is embedded.
+To change the site's visible brand: edit data/site.json. No external navigation links or provider
+credit buttons are permitted in first-party output. The build validator rejects outbound links.
+If a game has a fixed-size embedded player, set numeric native_width and native_height to its
+verified native dimensions; the complete frame will be proportionally scaled. Third-party
+embedded content is controlled by its host and may require attribution. Only use permitted embeds.
+The blog is intentionally unpublished from navigation until content is ready. No existing game
+code or artwork is recreated; third-party content is embedded.
 
 ## Local development (optional, for testers)
 Requires Python 3.10+; no third-party Python packages.
