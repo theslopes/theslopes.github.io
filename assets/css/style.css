@@ -12,7 +12,9 @@ dialog{width:min(520px,calc(100% - 32px));max-height:80vh;border:1px solid var(-
 /* Desktop player scales to the available viewport, preserving the game frame's
    native game ratio. The iframe document itself is controlled by its external host. */
 @media (min-width:801px){
-  .player-card{width:min(100%,var(--player-max-width,880px),max(320px,calc((100vh - 190px) * var(--player-aspect,1.7777778))));width:min(100%,var(--player-max-width,880px),max(320px,calc((100svh - 190px) * var(--player-aspect,1.7777778))))}
+  /* Keep the game itself above the fold; the toolbar may follow on short screens. */
+  .game-main{padding-top:12px}
+  .player-card{width:min(100%,1080px,max(320px,calc((100vh - 105px) * var(--player-aspect,1.7777778))));width:min(100%,1080px,max(320px,calc((100svh - 105px) * var(--player-aspect,1.7777778))))}
   .player-card:fullscreen{width:100%;height:100%;max-width:none}
 }
 @media (max-width:520px){
