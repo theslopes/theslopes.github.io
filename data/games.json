@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "slope",
+    "name": "Slope",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://www.y8.com/embed/slope",
+    "provider": "Y8",
+    "provider_url": "https://www.y8.com/games/slope/unity3d",
+    "seo_title": "Slope Unblocked – Play Slope Game Online",
+    "h1": "Slope Unblocked – Play Slope Game Online",
+    "description": "Play Slope online and steer a rolling ball along a fast 3D course. Learn the controls, avoid obstacles and try to beat your best run.",
+    "tagline": "An endless 3D reflex challenge.",
+    "controls": [{"keys":"← / →","action":"Steer left or right using your keyboard."}],
+    "facts": [{"label":"Genre","value":"Endless runner"},{"label":"Format","value":"Browser game"},{"label":"Controls","value":"Keyboard"},{"label":"Game provider","value":"Y8"}],
+    "sections": [
+      {"heading":"About Slope","paragraphs":["Slope is a fast-paced 3D browser game in which you guide a rolling ball along a narrow course. The objective is to keep moving for as long as possible without falling off the track or colliding with obstacles.","Straightforward controls make the game quick to learn, but the increasing speed makes careful positioning more important with every run. Each attempt is a chance to improve your reactions and beat your previous score."]},
+      {"heading":"How to play Slope","paragraphs":["Select the game player and start a run. Use the left and right arrow keys to guide the ball, stay on the track and avoid barriers. Watch the path ahead rather than focusing only on the ball. If a run ends, start again in the game player."]},
+      {"heading":"Tips to improve your Slope score","bullets":["Look ahead to spot gaps and obstacles early.","Make short steering adjustments instead of holding a direction for too long.","Leave room to move away from obstacles as the ball gains speed.","After a failed run, focus on the part of the track that caused the mistake."]},
+      {"heading":"Playing Slope in your browser","paragraphs":["This page embeds the game from Y8. Use the fullscreen control for a larger view, or the reload control if you need to restart the embedded player. A keyboard-equipped device is recommended; availability and touch controls depend on the game provider.","If you searched for Slope unblocked, note that the game still depends on your device, internet connection and network rules. This website cannot guarantee access on restricted networks."]}
+    ],
+    "faqs": [
+      {"q":"What is Slope?","a":"Slope is an endless 3D rolling-ball game that challenges you to stay on a track while avoiding obstacles."},
+      {"q":"How do I control the ball in Slope?","a":"Use the left and right arrow keys to steer the ball on a keyboard-equipped device."},
+      {"q":"Is Slope available to play for free?","a":"The embedded Y8 game is presented as a browser game and this website does not charge you to access its player. The third-party provider may display its own content."},
+      {"q":"Why is my game not loading?","a":"Check your connection, then use Reload in the game toolbar. If the embedded provider is unavailable, try its official game page. Network restrictions may also prevent loading."},
+      {"q":"Can I play Slope on a phone?","a":"This page is mobile responsive, but the third-party game may require a keyboard or offer different controls depending on the device."}
+    ]
+  },
+  {"slug":"slope-2","name":"Slope 2","category":"running","status":"draft","embed_url":""},
+  {"slug":"run-3","name":"Run 3","category":"running","status":"draft","embed_url":""},
+  {"slug":"tunnel-rush","name":"Tunnel Rush","category":"running","status":"draft","embed_url":""},
+  {"slug":"geometry-dash","name":"Geometry Dash","category":"arcade","status":"draft","embed_url":""},
+  {"slug":"stack-ball","name":"Stack Ball","category":"arcade","status":"draft","embed_url":""},
+  {"slug":"helix-jump","name":"Helix Jump","category":"arcade","status":"draft","embed_url":""},
+  {"slug":"drift-boss","name":"Drift Boss","category":"racing","status":"draft","embed_url":""},
+  {"slug":"moto-x3m","name":"Moto X3M","category":"racing","status":"draft","embed_url":""},
+  {"slug":"drive-mad","name":"Drive Mad","category":"racing","status":"draft","embed_url":""}
+]
