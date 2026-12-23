@@ -1,0 +1,12 @@
+{
+  "name": "Slope Play",
+  "language": "en",
+  "base_url": "",
+  "contact_email": "",
+  "homepage": "slope",
+  "categories": [
+    {"slug":"running","name":"Running games","description":"Fast-paced games that put timing, reflexes and movement to the test."},
+    {"slug":"arcade","name":"Arcade games","description":"Quick-play challenges where practice and precision make the difference."},
+    {"slug":"racing","name":"Racing games","description":"Driving and racing challenges that reward control, timing and skill."}
+  ]
+}

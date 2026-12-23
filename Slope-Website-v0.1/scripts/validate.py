@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Check generated HTML, routes, SEO metadata, sitemap, and the homepage iframe."""
+import argparse, json
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlparse, unquote
+from xml.etree import ElementTree as ET
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links=[]; self.h1=0; self.title=0; self.desc=0; self.canonical=[]; self.noindex=False; self.order=[]; self.ids=set();self.duplicates=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag in ("h1","iframe","header"): self.order.append(tag)
+        if tag=="h1": self.h1+=1
+        if tag=="title": self.title+=1
+        if tag=="meta" and a.get("name")=="description" and a.get("content"): self.desc+=1
+        if tag=="meta" and a.get("name")=="robots" and "noindex" in a.get("content",""): self.noindex=True
+        if tag=="link" and a.get("rel")=="canonical": self.canonical.append(a.get("href"))
+        if tag=="iframe":
+            assert a.get("src","").startswith("https://"),"Game iframe is not HTTPS"
+            assert a.get("title") and "allowfullscreen" in a,"Iframe needs title and fullscreen permission"
+        if a.get("id"):
+            if a["id"] in self.ids: self.duplicates.append(a["id"])
+            self.ids.add(a["id"])
+        for attr in ("href","src"):
+            if a.get(attr): self.links.append(a[attr])
+
+def validate(directory, site_url):
+    root=directory.resolve(); url=site_url.rstrip("/")+"/"; prefix=urlparse(url).path
+    files=sorted(root.rglob("*.html")); errors=[]; indexable=set(); seen=set()
+    for file in files:
+        page=Page(); page.feed(file.read_text(encoding="utf-8"))
+        rel=file.relative_to(root).as_posix(); route=rel.removesuffix("index.html") if rel.endswith("index.html") else rel
+        expected=url+route
+        if (page.h1,page.title,page.desc)!=(1,1,1): errors.append(rel+": needs one H1, title, description")
+        if page.canonical!=[expected]: errors.append(rel+": incorrect canonical")
+        if expected in seen: errors.append(rel+": duplicated canonical")
+        seen.add(expected)
+        if not page.noindex: indexable.add(expected)
+        if page.duplicates: errors.append(rel+": duplicate IDs")
+        if "iframe" in page.order and not page.order.index("header")<page.order.index("iframe")<page.order.index("h1"): errors.append(rel+": game must follow header and precede H1")
+        if rel=="index.html" and "iframe" not in page.order: errors.append("Missing homepage iframe")
+        for href in page.links:
+            p=urlparse(href)
+            if p.scheme or p.netloc: continue
+            if href.startswith("#"):
+                if href[1:] not in page.ids: errors.append(rel+": broken anchor "+href)
+                continue
+            if not p.path.startswith(prefix): errors.append(rel+": bad base path "+href); continue
+            target=root/unquote(p.path.removeprefix(prefix))
+            if target.is_dir(): target=target/"index.html"
+            if not target.is_file(): errors.append(rel+": broken link "+href)
+    xml=ET.parse(root/"sitemap.xml")
+    locations=[el.text for el in xml.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    if len(locations)!=len(set(locations)) or set(locations)!=indexable: errors.append("Sitemap and indexable canonicals differ")
+    if "Sitemap: "+url+"sitemap.xml" not in (root/"robots.txt").read_text(): errors.append("Invalid sitemap directive")
+    catalog=json.loads((root/"game-catalog.json").read_text())
+    if not catalog or any(not (root/(g["path"].removeprefix(prefix))/"index.html").is_file() for g in catalog): errors.append("Invalid game catalog")
+    if errors: raise SystemExit("\n".join(errors))
+    print(f"PASS: {len(files)} pages; all internal asset/page links, metadata, canonicals, sitemap and game order validated.")
+if __name__=="__main__":
+    p=argparse.ArgumentParser();p.add_argument("directory",type=Path);p.add_argument("--base-url",required=True);a=p.parse_args();validate(a.directory,a.base_url)
