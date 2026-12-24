@@ -83,28 +83,438 @@
       }
     ],
     "native_width": 960,
-    "native_height": 641
+    "native_height": 641,
+    "thumbnail": "assets/images/slope.webp",
+    "related_editorial": [
+      {
+        "slug": "slope-2",
+        "reason": "Keep the rolling-ball challenge going on a different track."
+      },
+      {
+        "slug": "slope-3",
+        "reason": "Practice controlling speed and positioning over narrow slopes."
+      },
+      {
+        "slug": "run-3",
+        "reason": "Switch from rolling to jumping through space tunnels."
+      }
+    ]
   },
   {
     "slug": "slope-2",
     "name": "Slope 2",
     "category": "running",
-    "status": "draft",
-    "embed_url": ""
+    "status": "published",
+    "embed_url": "https://game.azgame.io/slope-2/",
+    "seo_title": "Slope 2 Unblocked – Play Online",
+    "h1": "Slope 2 Unblocked – Play Online",
+    "description": "Play Slope 2 online, guide a rolling ball down neon tracks, dodge barriers and gaps, and learn how to control your speed and improve your run.",
+    "tagline": "A fast rolling-ball challenge with new track hazards.",
+    "thumbnail": "assets/images/slope-2.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Steer the ball left or right."
+      },
+      {
+        "keys": "A / D",
+        "action": "Alternative left and right steering keys."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Endless runner"
+      },
+      {
+        "label": "Format",
+        "value": "3D browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Survive and improve your score"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope 2?",
+        "paragraphs": [
+          "Slope 2 puts you in charge of a ball racing down a series of elevated 3D tracks. The ball advances automatically, so your job is to choose a safe line as the path changes. Narrow platforms, gaps and obstacles create a challenge that gets harder as the run continues.",
+          "The familiar steering system is easy to understand. The important difference is how quickly you must interpret changes in the course. Use a clear part of the track, prepare for the next ramp and avoid steering off an edge."
+        ]
+      },
+      {
+        "heading": "How to play Slope 2",
+        "paragraphs": [
+          "Start the game above and click inside the player if the keyboard does not respond. Guide the ball with the left and right arrow keys. Anticipate the route ahead instead of waiting until an obstacle is close.",
+          "If you lose your balance or collide with a barrier, use the game's restart option and try a slightly different approach. Focus on surviving the next section before chasing a high score."
+        ]
+      },
+      {
+        "heading": "Tips for a longer run",
+        "bullets": [
+          "Look beyond the ball to identify the next safe landing area.",
+          "Use short steering inputs on narrow platforms.",
+          "Avoid moving to the edge unless it is necessary to pass a barrier.",
+          "If a speed boost appears, prepare a clear line before reaching it."
+        ]
+      },
+      {
+        "heading": "Slope 2 compared with Slope",
+        "paragraphs": [
+          "Both games reward precise steering and quick reactions. If you enjoy the original's short control scheme, Slope 2 lets you practice those skills against a different course. Neither requires you to manage separate acceleration or braking controls."
+        ]
+      },
+      {
+        "heading": "Play Slope 2 in your browser",
+        "paragraphs": [
+          "Use the embedded player to start a run. The fullscreen and reload controls on this page can help if you need a larger view or a fresh player. Device and network restrictions may affect access."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the goal of Slope 2?",
+        "a": "Guide the ball along the track for as long as possible without falling or hitting obstacles."
+      },
+      {
+        "q": "How do I control the ball?",
+        "a": "Use the left and right arrow keys, or A and D if supported by the embedded version."
+      },
+      {
+        "q": "Can I play Slope 2 on mobile?",
+        "a": "The page fits smaller screens, but touch controls depend on the embedded version."
+      },
+      {
+        "q": "Why is Slope 2 not loading?",
+        "a": "Click Reload or refresh the page, then check your network connection. Availability may depend on the game host."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Practice the original rolling-ball challenge."
+      },
+      {
+        "slug": "slope-3",
+        "reason": "Try another fast-paced downhill course."
+      },
+      {
+        "slug": "tunnel-rush",
+        "reason": "Test your reactions in a tunnel instead of on a track."
+      }
+    ]
+  },
+  {
+    "slug": "slope-3",
+    "name": "Slope 3",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://game.azgame.io/slope-3/",
+    "seo_title": "Slope 3 Unblocked – Play Online",
+    "h1": "Slope 3 Unblocked – Play Online",
+    "description": "Play Slope 3 online and guide the ball through a challenging 3D downhill course. Learn steering, obstacle avoidance and ways to improve your distance.",
+    "tagline": "Balance, quick reactions and precise steering.",
+    "thumbnail": "assets/images/slope-3.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Move the ball left or right."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Endless runner"
+      },
+      {
+        "label": "Format",
+        "value": "3D browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Stay on the track"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope 3?",
+        "paragraphs": [
+          "Slope 3 is a downhill rolling-ball game in which a narrow elevated route becomes your main challenge. You must steer around obstacles, keep the ball balanced and position it for the next section of the course.",
+          "The game is built on a straightforward idea: the longer you remain on the track, the more chances you have to improve your score. As the ball travels faster, the time available for corrections becomes shorter."
+        ]
+      },
+      {
+        "heading": "How to play Slope 3",
+        "paragraphs": [
+          "Start a run in the player and use the left and right arrow keys to steer. Let the ball move forward while you scan the path. Aim to make your next adjustment before reaching a difficult part of the course.",
+          "Instead of making a sudden turn whenever you see an obstacle, decide where there is room to pass and ease toward that space. Moving too far left or right can be just as costly as hitting an obstacle."
+        ]
+      },
+      {
+        "heading": "Strategies to improve your score",
+        "bullets": [
+          "Plan your path using the farthest visible track segments.",
+          "Stay near the middle when the route is clear.",
+          "Make small corrections when the ball gains speed.",
+          "Treat each failed run as feedback rather than rushing into larger movements."
+        ]
+      },
+      {
+        "heading": "How Slope 3 compares with other rolling games",
+        "paragraphs": [
+          "The core rolling-and-steering challenge will feel familiar to players of Slope and Slope 2. Slope 3 is another way to work on timing and precision in a fast 3D setting. Try different courses and see which one suits your play style."
+        ]
+      },
+      {
+        "heading": "Play Slope 3 online",
+        "paragraphs": [
+          "The player above runs inside the browser. You can switch to fullscreen from the game toolbar or reload the embedded player. Access and available controls depend on your device, connection and the game host."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is Slope 3 about?",
+        "a": "It is a reflex-focused game where you guide a rapidly rolling ball along a challenging course."
+      },
+      {
+        "q": "How can I stay on the track?",
+        "a": "Look ahead, keep movements brief and prepare for narrow sections before reaching them."
+      },
+      {
+        "q": "Do I need to install a game?",
+        "a": "You can use this page's embedded browser player; no separate installation is required by this website."
+      },
+      {
+        "q": "What if the controls do not respond?",
+        "a": "Click inside the game frame first. Reload the player if needed."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Return to the original challenge."
+      },
+      {
+        "slug": "slope-2",
+        "reason": "Try another rolling-ball course."
+      },
+      {
+        "slug": "run-3",
+        "reason": "Switch to a running game that adds jumping and tunnel navigation."
+      }
+    ]
   },
   {
     "slug": "run-3",
     "name": "Run 3",
     "category": "running",
-    "status": "draft",
-    "embed_url": ""
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/run-3",
+    "seo_title": "Run 3 Unblocked – Play Online",
+    "h1": "Run 3 Unblocked – Play Online",
+    "description": "Play Run 3 online, jump over gaps in space tunnels and discover how rotating the tunnel helps you find a safe route through its challenges.",
+    "tagline": "Run and jump through platforms in outer space.",
+    "thumbnail": "assets/images/run-3.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Move from side to side."
+      },
+      {
+        "keys": "Space / ↑",
+        "action": "Jump over a gap or toward a nearby wall."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Running platformer"
+      },
+      {
+        "label": "Format",
+        "value": "3D browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Navigate space tunnels"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Run 3?",
+        "paragraphs": [
+          "Run 3 is a running and platform game set inside tunnels in outer space. A small character moves forward through a route containing missing floor sections. You control sideways movement and jumps to reach solid platforms.",
+          "The unusual part is the ability to run onto a tunnel wall and change which surface acts as the floor. A broken path in front of you does not always mean that jumping straight ahead is the safest choice."
+        ]
+      },
+      {
+        "heading": "How to play Run 3",
+        "paragraphs": [
+          "Use the left or right arrow key to move across the tunnel and the jump control to cross gaps. Check the solid platforms ahead before committing to a jump. Where the path allows it, move onto an adjacent tunnel surface to open another route.",
+          "Try the first challenges slowly enough to understand how the camera and tunnel orientation change. When you encounter a difficult gap, look at the walls as well as the surface under your character."
+        ]
+      },
+      {
+        "heading": "Tips for difficult tunnel sections",
+        "bullets": [
+          "Identify a solid landing platform before jumping.",
+          "Use the side walls when the floor is broken.",
+          "Avoid correcting your direction too late during a jump.",
+          "Practice each tricky section until you can recognize its safest path."
+        ]
+      },
+      {
+        "heading": "Explore and survival challenges",
+        "paragraphs": [
+          "Run 3 is known for level-based exploration and distance-focused play. The mode and character choices available depend on the version shown in the game player. Choose the mode that fits whether you prefer completing levels or practicing long runs."
+        ]
+      },
+      {
+        "heading": "Play Run 3 in your browser",
+        "paragraphs": [
+          "Start within the game frame above. You can enlarge the player using fullscreen or reload it if needed. Keyboard controls are recommended, while other input methods depend on the embedded version."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do you jump in Run 3?",
+        "a": "Use the up arrow or spacebar when supported by the game."
+      },
+      {
+        "q": "Why can you run on walls?",
+        "a": "Changing the active tunnel surface helps you find routes around gaps."
+      },
+      {
+        "q": "Is Run 3 the same as Slope?",
+        "a": "No. Slope focuses on steering a rolling ball; Run 3 adds jumping and tunnel rotation."
+      },
+      {
+        "q": "Can I play without downloading?",
+        "a": "The embedded player is available in the browser when the host and device support it."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "tunnel-rush",
+        "reason": "Navigate another fast-moving tunnel challenge."
+      },
+      {
+        "slug": "slope",
+        "reason": "Try a rolling-ball game with a simpler control scheme."
+      },
+      {
+        "slug": "slope-3",
+        "reason": "Challenge your steering and reflexes downhill."
+      }
+    ]
   },
   {
     "slug": "tunnel-rush",
     "name": "Tunnel Rush",
     "category": "running",
-    "status": "draft",
-    "embed_url": ""
+    "status": "published",
+    "embed_url": "https://tunnelrushonline2.github.io/file/",
+    "seo_title": "Tunnel Rush Unblocked – Play Online",
+    "h1": "Tunnel Rush Unblocked – Play Online",
+    "description": "Play Tunnel Rush online, move through a fast 3D tunnel and dodge incoming barriers. Learn how to read openings and improve your timing.",
+    "tagline": "Find the safe opening before each barrier reaches you.",
+    "thumbnail": "assets/images/tunnel-rush.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Move left or right around the tunnel."
+      },
+      {
+        "keys": "A / D",
+        "action": "Alternative movement keys if supported."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Reflex running game"
+      },
+      {
+        "label": "Format",
+        "value": "3D browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Avoid tunnel obstacles"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Tunnel Rush?",
+        "paragraphs": [
+          "Tunnel Rush is a first-person reflex game that sends you through a tunnel containing incoming barriers. You move around the tunnel to reach open space and avoid colliding with the obstacles ahead.",
+          "Unlike a conventional track game, the challenge is not simply steering along a road. The opening may appear at different positions around the tunnel, so you must quickly read the available path. Some patterns require an early move, while others reward patience and small corrections."
+        ]
+      },
+      {
+        "heading": "How to play Tunnel Rush",
+        "paragraphs": [
+          "Start in the game frame and use the left and right controls to move toward a clear opening. Focus on where the next barrier can be safely passed rather than the colors and shapes surrounding it.",
+          "Once an opening is lined up, avoid unnecessary movements. Observe the next barrier as soon as it becomes visible, and make a new adjustment only when needed."
+        ]
+      },
+      {
+        "heading": "Tips for better reactions",
+        "bullets": [
+          "Look toward the next opening instead of the nearest wall.",
+          "Move early but avoid steering beyond the safe gap.",
+          "Use short inputs when a small correction is enough.",
+          "Take a break if the rapid movement or flashing visuals cause discomfort."
+        ]
+      },
+      {
+        "heading": "Tunnel Rush compared with other running games",
+        "paragraphs": [
+          "Tunnel Rush emphasizes reading gaps in an enclosed 3D route. Other running games may ask you to balance a ball on a platform or jump across holes. Each develops a different mix of timing, positioning and reaction skills."
+        ]
+      },
+      {
+        "heading": "Playing Tunnel Rush online",
+        "paragraphs": [
+          "The embedded game above can be played from a supported browser. Use fullscreen for a larger view and Reload to restart the frame if necessary. Controls, game modes and access can vary by version, device and network."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I move in Tunnel Rush?",
+        "a": "Use left and right arrow controls, or the equivalent shown by the game."
+      },
+      {
+        "q": "What happens when I hit a barrier?",
+        "a": "A collision can end the attempt; restart using the game's menu."
+      },
+      {
+        "q": "How can I improve my reactions?",
+        "a": "Look farther ahead, identify the next opening and avoid overcorrecting."
+      },
+      {
+        "q": "Is Tunnel Rush a racing game?",
+        "a": "It is primarily a reflex and obstacle-avoidance game rather than a car race."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "run-3",
+        "reason": "Explore a space tunnel that adds platform jumping."
+      },
+      {
+        "slug": "slope",
+        "reason": "Practice steering on a narrow downhill track."
+      },
+      {
+        "slug": "drift-boss",
+        "reason": "Try a directional timing challenge with a car."
+      }
+    ]
   },
   {
     "slug": "geometry-dash",
@@ -131,8 +541,110 @@
     "slug": "drift-boss",
     "name": "Drift Boss",
     "category": "racing",
-    "status": "draft",
-    "embed_url": ""
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/drift-boss",
+    "seo_title": "Drift Boss Unblocked – Play Online",
+    "h1": "Drift Boss Unblocked – Play Online",
+    "description": "Play Drift Boss online, time your drifts on a narrow zigzag road, collect coins and learn how to stay on the track for a higher score.",
+    "tagline": "One-button drifting on a road with no room for mistakes.",
+    "thumbnail": "assets/images/drift-boss.webp",
+    "controls": [
+      {
+        "keys": "Space / Hold",
+        "action": "Press and hold to drift right."
+      },
+      {
+        "keys": "Release",
+        "action": "Release to turn left."
+      },
+      {
+        "keys": "Click / Tap",
+        "action": "Use the on-screen input when supported."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Driving skill game"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Travel farther and collect coins"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Drift Boss?",
+        "paragraphs": [
+          "Drift Boss is a timing-based driving game. Your car moves forward on its own along a narrow road, and you decide when to change its direction. The road changes direction repeatedly, leaving little space for late corrections.",
+          "Unlike games that use a full set of driving controls, Drift Boss focuses on a single repeated action. Learning when to press and when to release is more useful than pressing as quickly as possible."
+        ]
+      },
+      {
+        "heading": "How to play Drift Boss",
+        "paragraphs": [
+          "Start the game above and watch how the road bends. Press and hold the game's drift input to steer right, then release it to change direction. On a desktop, try the spacebar or the mouse as indicated by the game.",
+          "Prepare for turns while the car is still on the straight section. Stay on the platform for as long as possible and collect coins when you can do so without risking a fall."
+        ]
+      },
+      {
+        "heading": "Drift Boss high-score tips",
+        "bullets": [
+          "Look at the next bend rather than only at the car.",
+          "Learn the distance your car travels before each turn.",
+          "Release the control when you have a safe line toward the next corner.",
+          "Prioritize staying on the road over reaching a difficult coin."
+        ]
+      },
+      {
+        "heading": "Coins and vehicle choices",
+        "paragraphs": [
+          "Coins can give you new goals as you improve your timing. Depending on the game version, you may be able to save coins for vehicles or use them for in-game bonuses. Check the menus in the player to see which choices are available."
+        ]
+      },
+      {
+        "heading": "Playing Drift Boss in the browser",
+        "paragraphs": [
+          "This website provides an embedded game player. Use the fullscreen and reload controls if needed. Touch support and the available game features may vary across devices."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best way to play Drift Boss?",
+        "a": "Read the next turn early and focus on the timing of your press and release."
+      },
+      {
+        "q": "How do you earn coins in Drift Boss?",
+        "a": "Collect the coins you encounter while driving along the track."
+      },
+      {
+        "q": "Does Drift Boss end?",
+        "a": "A run ends when you leave the road; the challenge is to travel as far as possible."
+      },
+      {
+        "q": "Can I play with one button?",
+        "a": "Yes. The main steering mechanic uses a press-and-release input."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Try a fast rolling-ball game where staying on the track matters too."
+      },
+      {
+        "slug": "slope-2",
+        "reason": "Practice precise steering on a downhill track."
+      },
+      {
+        "slug": "tunnel-rush",
+        "reason": "Try a different reflex challenge with incoming barriers."
+      }
+    ]
   },
   {
     "slug": "moto-x3m",

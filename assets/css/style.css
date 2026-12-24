@@ -12,9 +12,7 @@ dialog{width:min(520px,calc(100% - 32px));max-height:80vh;border:1px solid var(-
 /* Desktop player scales to the available viewport, preserving the game frame's
    native game ratio. The iframe document itself is controlled by its external host. */
 @media (min-width:801px){
-  /* Keep the game itself above the fold; the toolbar may follow on short screens. */
-  .game-main{padding-top:12px}
-  .player-card{width:min(100%,1080px,max(320px,calc((100vh - 105px) * var(--player-aspect,1.7777778))));width:min(100%,1080px,max(320px,calc((100svh - 105px) * var(--player-aspect,1.7777778))))}
+  .player-card{width:min(100%,var(--player-max-width,880px),max(320px,calc((100vh - 190px) * var(--player-aspect,1.7777778))));width:min(100%,var(--player-max-width,880px),max(320px,calc((100svh - 190px) * var(--player-aspect,1.7777778))))}
   .player-card:fullscreen{width:100%;height:100%;max-width:none}
 }
 @media (max-width:520px){
@@ -27,3 +25,6 @@ dialog{width:min(520px,calc(100% - 32px));max-height:80vh;border:1px solid var(-
 }
 
 @container (max-width:540px){.player-toolbar{padding:8px;gap:5px}.player-actions{gap:5px}.player-actions .tool-label{display:none}.tool-btn{padding:5px 9px;min-width:33px}}
+
+/* v0.3: supplied brand and game images */
+.brand-logo{display:block;width:auto;max-width:145px;height:38px;object-fit:contain}.footer-brand .brand-logo{height:30px;max-width:130px}.article-featured{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--card2)}.article-featured img{display:block;width:100%;height:auto}.editorial-links a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.editorial-links li+li{margin-top:7px}@media(max-width:520px){.brand-logo{height:31px;max-width:116px}}

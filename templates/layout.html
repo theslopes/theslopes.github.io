@@ -8,14 +8,14 @@
   <meta name="description" content="$description">
   $seo
   <link rel="stylesheet" href="${base}assets/css/style.css">
-  <link rel="icon" type="image/svg+xml" href="${base}assets/images/icon.svg">
+  $favicon
   <script defer src="${base}assets/js/main.js"></script>
 </head>
 <body data-base="$base">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="nav wrap">
-      <a class="brand" href="$base" aria-label="$brand home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>$brand</span></a>
+      <a class="brand" href="$base" aria-label="$brand home">$brand_content</a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="$base">Slope Unblocked</a>
         <a href="${base}games/">All games</a>
@@ -31,7 +31,7 @@
     $body
   </main>
   <footer class="site-footer"><div class="wrap footer-inner">
-    <div><a class="brand footer-brand" href="$base"><span class="brand-mark" aria-hidden="true"><span></span></span>$brand</a><p>Browser games &amp; gameplay guides.</p></div>
+    <div><a class="brand footer-brand" href="$base">$brand_content</a><p>Browser games &amp; gameplay guides.</p></div>
     <nav aria-label="Footer navigation"><a href="${base}games/">Games</a><a href="${base}categories/">Categories</a><a href="${base}about/">About</a><a href="${base}privacy/">Privacy</a>$blog_link</nav>
   </div></footer>
   <dialog id="game-dialog" aria-labelledby="dialog-heading">

@@ -34,7 +34,7 @@ def check_data(site, games):
                     raise ValueError("Native player dimensions must both be integers between 240 and 4096")
             if game.get("thumbnail"):
                 image = Path(game["thumbnail"])
-                if image.is_absolute() or ".." in image.parts or not image.parts or image.parts[0] != "assets" or not (ROOT / image).is_file(): raise ValueError("Invalid game thumbnail")
+                if image.is_absolute() or ".." in image.parts or not image.parts or image.parts[0] != "assets": raise ValueError("Invalid game thumbnail")
     if next(g for g in games if g["slug"]==site["homepage"])["status"]!="published": raise ValueError("Homepage must be published")
 
 def build(out: Path, base_url: str | None = None):
@@ -64,7 +64,15 @@ def build(out: Path, base_url: str | None = None):
     def cat_path(c): return "categories/"+c["slug"]+"/"
     def pathurl(path): return base+path
     canonical_urls=[]
-    def write_page(path, title, desc, body, index=True, main_class="listing-main", schema=None):
+    def available_asset(path):
+        return bool(path and (ROOT / path).is_file())
+    logo_path="assets/images/slope-logo.webp"
+    icon_path="assets/images/favicon.png"
+    favicon=(f'<link rel="icon" type="image/png" href="{esc(base+icon_path)}">' if available_asset(icon_path)
+             else f'<link rel="icon" type="image/svg+xml" href="{esc(base+"assets/images/icon.svg")}">')
+    brand_content=(f'<img class="brand-logo" src="{esc(base+logo_path)}" alt="{esc(site["name"])}">' if available_asset(logo_path)
+                   else '<span class="brand-mark" aria-hidden="true"><span></span></span><span>'+esc(site["name"])+'</span>')
+    def write_page(path, title, desc, body, index=True, main_class="listing-main", schema=None, image=None):
         canonical=url+path
         if path.endswith(".html"): filename=out/path
         else: filename=out/path/"index.html"
@@ -77,13 +85,17 @@ def build(out: Path, base_url: str | None = None):
             '<meta property="og:url" content="'+esc(canonical)+'">',
             '<meta name="twitter:card" content="summary">'
         ]
+        if available_asset(image):
+            seo[-1]='<meta name="twitter:card" content="summary_large_image">'
+            seo.append('<meta property="og:image" content="'+esc(url+image)+'">')
+            seo.append('<meta name="twitter:image" content="'+esc(url+image)+'">')
         if schema:
             seo.append('<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")+'</script>')
-        page=template("layout.html",language=esc(site["language"]),title=esc(title),description=esc(desc),seo="\n  ".join(seo),base=esc(base),brand=esc(site["name"]),main_class=main_class,body=body,blog_link="")
+        page=template("layout.html",language=esc(site["language"]),title=esc(title),description=esc(desc),seo="\n  ".join(seo),base=esc(base),brand=esc(site["name"]),main_class=main_class,body=body,blog_link="",favicon=favicon,brand_content=brand_content)
         filename.parent.mkdir(parents=True,exist_ok=True);filename.write_text(page,encoding="utf-8")
         if index: canonical_urls.append(canonical)
     def game_card(g):
-        if g.get("thumbnail"):
+        if available_asset(g.get("thumbnail")):
             artwork=f'<img src="{esc(base+g["thumbnail"])}" alt="" width="320" height="180" loading="lazy">'
         else:
             artwork=f'<span aria-hidden="true">{esc(g["name"][:2].upper())}</span>'
@@ -110,15 +122,24 @@ def build(out: Path, base_url: str | None = None):
         controls=''.join('<div class="control-row"><kbd>'+esc(c["keys"])+'</kbd><p>'+esc(c["action"])+'</p></div>' for c in g["controls"])
         facts=''.join('<div><dt>'+esc(f["label"])+'</dt><dd>'+esc(f["value"])+'</dd></div>' for f in g["facts"])
         links=''.join('<a href="'+esc(pathurl(cat_path(c)))+'">'+esc(c["name"])+'<span aria-hidden="true">→</span></a>' for c in cats)
+        featured=""
+        if available_asset(g.get("thumbnail")):
+            featured=f'<figure class="article-featured"><img src="{esc(base+g["thumbnail"])}" alt="{esc(g["name"]+" featured illustration")}" loading="lazy"></figure>'
+        editorial_items=[]
+        for item in g.get("related_editorial",[]):
+            target=next((x for x in published if x["slug"]==item["slug"] and x!=g),None)
+            if target:
+                editorial_items.append(f'<li><a href="{esc(pathurl(game_path(target)))}">{esc(target["name"])}</a> — {esc(item["reason"])}</li>')
+        editorial=('<section class="card editorial-links"><h2>More games to try</h2><ul>'+''.join(editorial_items)+'</ul></section>') if editorial_items else ""
         native_width, native_height = g.get("native_width", 0), g.get("native_height", 0)
         player_style = ""
         if native_width and native_height:
             ratio = native_width / native_height
             max_width = min(880, round(500 * ratio))
             player_style = f' style="--player-aspect:{ratio:.8f};--player-max-width:{max_width}px"'
-        body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),player_style=player_style,native_width=native_width,native_height=native_height,frame_width=native_width or 960,frame_height=native_height or 540,slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links)
+        body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),player_style=player_style,native_width=native_width,native_height=native_height,frame_width=native_width or 960,frame_height=native_height or 540,slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links,featured=featured,editorial=editorial)
         schema={"@context":"https://schema.org","@type":"WebPage","name":g["h1"],"description":g["description"],"url":url+game_path(g),"inLanguage":site["language"],"mainEntity":{"@type":"VideoGame","name":g["name"],"genre":category[g["category"]]["name"]}}
-        write_page(game_path(g),g["seo_title"],g["description"],body,main_class="game-main",schema=schema)
+        write_page(game_path(g),g["seo_title"],g["description"],body,main_class="game-main",schema=schema,image=g.get("thumbnail"))
     write_page("games/","All browser games | "+site["name"],"Browse our playable browser games.",listing("All games","Choose a game to play in your browser.",cards(published)),index=len(published)>1)
     write_page("categories/","Game categories | "+site["name"],"Browse running, arcade and racing games.",listing("Game categories","Find games by category.",cat_cards()),index=len(published)>1)
     for c in cats:

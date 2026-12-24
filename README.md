@@ -1,6 +1,5 @@
-# Slope — v0.2
-Slope homepage, compact native-size player, centered navigation, 3 category routes,
-9 proposed draft games, SEO generation and GitHub Pages deployment.
+# Slope — v0.3
+Six published game pages, three category routes, original gameplay guides, related games, editorial cross-links, supplied branding support and GitHub Pages deployment.
 
 ## Before you publish
 - Choose your public organization name. Example: slope-unblocked.
@@ -42,22 +41,44 @@ Official references:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
 ## Current content and SEO behavior
-The program generates a homepage, game directory, category directory, running/arcade/racing pages,
-about and privacy pages, a non-indexed blog placeholder and a 404 page.
-Nine proposed games are drafts; they do not become public, playable pages or sitemap entries until
-we have the authorized HTTPS embed, researched original content and metadata. At this milestone
-ONLY the Slope homepage is included in the sitemap. Other listings/category pages become indexable
-when their actual game content is available. There are no fake ratings or ratings markup.
-Use the final GitHub Pages site URL as the Search Console URL-prefix property and submit sitemap.xml.
-For a project-site URL /Slope/, robots.txt is within that path and is not a host-level robots file;
-the root organization site is preferred for correct control of robots.txt.
+The homepage and five game pages (Slope 2, Slope 3, Drift Boss, Run 3 and Tunnel Rush)
+are generated along with the all-games and category directories. Slope, Slope 2,
+Slope 3, Run 3 and Tunnel Rush belong to Running games; Drift Boss belongs to
+Racing games. The Arcade games category has no published games yet and remains
+noindex. Five other proposed games remain unpublished drafts.
+Every game page links directly to each of the other five via related cards and
+includes additional editorial links within its gameplay guide. Categories and
+the all-games directory provide additional crawlable internal links. New published
+pages, populated category pages and directories enter sitemap.xml; the about,
+privacy, empty arcade category and blog placeholder remain noindex.
+Use the final GitHub Pages site URL as the Search Console URL-prefix property
+and submit sitemap.xml. For a project-site URL /Slope/, robots.txt is within that
+path and is not a host-level robots file; the root organization site is preferred.
+
+## Upload your supplied branding and featured images
+Place these exact lowercase filenames in assets/images/ (not in the generated dist folder):
+- slope-logo.webp
+- favicon.png
+- slope.webp
+- slope-2.webp
+- slope-3.webp
+- drift-boss.webp
+- run-3.webp
+- tunnel-rush.webp
+
+Use actual WebP and PNG files as appropriate; do not merely rename extensions.
+The site automatically uses the logo, favicon and corresponding game images when
+they are present. Each game image appears in its article, directory/related cards
+and social-preview metadata. Until upload, the site uses its existing text/icon
+brand, SVG favicon and initial-based game card placeholders with no broken images.
+A 16:9 image (for example, 1200 x 675 px) is recommended for the gameplay illustrations.
 
 ## Future publishing (you do not need to edit this yourself)
 Send the game name and embed URL/code to your assistant; it will provide complete replacement
 data/games.json and any needed images or other changed files, with individual commit messages.
 The build automatically creates the game page, category grids, related games, catalog and sitemap.
 Set status to published only after all required fields are complete. Optional thumbnails can use
-authorized images in assets/images (set thumbnail to assets/images/filename.webp).
+authorized images in assets/images (set thumbnail to assets/images/filename.webp). Missing optional artwork uses a safe fallback.
 To change the site's visible brand: edit data/site.json. No external navigation links or provider
 credit buttons are permitted in first-party output. The build validator rejects outbound links.
 If a game has a fixed-size embedded player, set numeric native_width and native_height to its
@@ -86,7 +107,7 @@ If uploading or replacing files individually:
 | File | Commit message |
 | --- | --- |
 | data/site.json | chore: define site identity and initial categories |
-| data/games.json | content: add Slope homepage content and planned game drafts |
+| data/games.json | content: publish five additional game guides and cross-links |
 | templates/layout.html | feat: add shared site layout and navigation |
 | templates/game.html | feat: create responsive game player and content template |
 | templates/listing.html | feat: add reusable game and category listings |

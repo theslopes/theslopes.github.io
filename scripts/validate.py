@@ -31,11 +31,12 @@ class Page(HTMLParser):
 
 def validate(directory, site_url):
     root=directory.resolve(); url=site_url.rstrip("/")+"/"; prefix=urlparse(url).path
-    files=sorted(root.rglob("*.html")); errors=[]; indexable=set(); seen=set()
+    files=sorted(root.rglob("*.html")); errors=[]; indexable=set(); seen=set(); pages={}
     for file in files:
         page=Page(); page.feed(file.read_text(encoding="utf-8"))
         rel=file.relative_to(root).as_posix(); route=rel.removesuffix("index.html") if rel.endswith("index.html") else rel
         expected=url+route
+        pages[prefix+route]=page
         if (page.h1,page.title,page.desc)!=(1,1,1): errors.append(rel+": needs one H1, title, description")
         if page.canonical!=[expected]: errors.append(rel+": incorrect canonical")
         if expected in seen: errors.append(rel+": duplicated canonical")
@@ -68,6 +69,23 @@ def validate(directory, site_url):
     if "Sitemap: "+url+"sitemap.xml" not in (root/"robots.txt").read_text(): errors.append("Invalid sitemap directive")
     catalog=json.loads((root/"game-catalog.json").read_text())
     if not catalog or any(not (root/(g["path"].removeprefix(prefix))/"index.html").is_file() for g in catalog): errors.append("Invalid game catalog")
+    if catalog:
+        # Catalog and category hubs provide crawlable links; for batches of
+        # seven or fewer games, every game must also link to every other game.
+        paths={g["path"] for g in catalog}
+        listing=pages.get(prefix+"games/")
+        if not listing or not paths.issubset(set(listing.navigation)):
+            errors.append("Game directory is missing a published game")
+        for path in paths:
+            page=pages.get(path)
+            if not page: continue
+            category_inbound=any(path in p.navigation for route,p in pages.items()
+                                 if route.startswith(prefix+"categories/") and route!=prefix+"categories/")
+            if not category_inbound: errors.append(path+": no category link to game")
+            if len(paths)<=7 and not (paths-{path}).issubset(set(page.navigation)):
+                errors.append(path+": missing direct links to other published games")
+            if not any(path in p.navigation for route,p in pages.items() if route!=path):
+                errors.append(path+": orphan game")
     if errors: raise SystemExit("\n".join(errors))
     print(f"PASS: {len(files)} pages; all internal asset/page links, metadata, canonicals, sitemap, game order and no outbound links validated.")
 if __name__=="__main__":
