@@ -75,7 +75,7 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
                 assert not (set(page.article_images)&thumbnails), "Featured images should not appear inside the article"
                 assert page.events==["article-end","related","footer"], "Related Games must follow article and precede footer"
                 assert actual==set(page.related_images)&thumbnails, "Game artwork should be restricted to related tiles"
-                related=sorted((g for g in published if g!=current),key=lambda g:g["category"]!=current["category"])[:12]
+                related=sorted((g for g in published if g!=current),key=lambda g:g["category"]!=current["category"])[:24]
                 assert set(page.related_links)=={prefix+route(g) for g in related}, "Related links incorrect"
                 expected={prefix+g["thumbnail"] for g in related if g.get("thumbnail") and (out/g["thumbnail"]).is_file()}
                 assert actual==expected, "Related artwork incorrect"

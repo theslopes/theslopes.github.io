@@ -97,6 +97,14 @@
       {
         "slug": "run-3",
         "reason": "Switch from rolling to jumping through space tunnels."
+      },
+      {
+        "slug": "subway-surfers",
+        "reason": "Switch to lane-based running and obstacle avoidance."
+      },
+      {
+        "slug": "speed-stars",
+        "reason": "Try a timing-focused sprint game."
       }
     ]
   },
@@ -408,6 +416,14 @@
       {
         "slug": "slope-3",
         "reason": "Challenge your steering and reflexes downhill."
+      },
+      {
+        "slug": "subway-surfers",
+        "reason": "Explore a lane-based arcade runner."
+      },
+      {
+        "slug": "speed-stars",
+        "reason": "Practice rhythm and sprint timing on a track."
       }
     ]
   },
@@ -655,15 +671,122 @@
       {
         "slug": "drive-mad-2",
         "reason": "Practice momentum control on winter-themed obstacle courses."
+      },
+      {
+        "slug": "moto-x3m",
+        "reason": "Try stunt-bike balancing and time-based courses."
       }
     ]
   },
   {
     "slug": "moto-x3m",
     "name": "Moto X3M",
-    "category": "racing",
-    "status": "draft",
-    "embed_url": ""
+    "category": "arcade",
+    "status": "published",
+    "embed_url": "https://moto-x3mgame.github.io/a8/moto-x3m/",
+    "seo_title": "Moto X3M Unblocked – Play Bike Stunt Game Online",
+    "h1": "Moto X3M Unblocked – Play Bike Stunt Game Online",
+    "description": "Play Moto X3M online and ride a stunt bike over ramps and hazards. Learn to balance the bike, avoid crashes and improve your finish time.",
+    "tagline": "Ride, balance and beat the clock on stunt tracks.",
+    "thumbnail": "assets/images/moto-x3m.webp",
+    "controls": [
+      {
+        "keys": "↑ / W",
+        "action": "Accelerate when supported."
+      },
+      {
+        "keys": "↓ / S",
+        "action": "Brake or slow down."
+      },
+      {
+        "keys": "← / →",
+        "action": "Lean and balance the bike."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Motorbike stunt game"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Reach the finish and improve level times"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Moto X3M?",
+        "paragraphs": [
+          "Moto X3M is a motorbike stunt game where each course is filled with ramps, steep drops, moving obstacles and other hazards. You control the bike's speed and its angle as it travels over the track, aiming to reach the finish line in as little time as possible.",
+          "It combines arcade action with physics-based balance. A fast approach can be useful on a long jump, but it can also make a landing harder to control. The challenge is learning how much acceleration each section needs."
+        ]
+      },
+      {
+        "heading": "How to play Moto X3M",
+        "paragraphs": [
+          "Select a level in the game above. Use the acceleration control to move the motorcycle forward, brake when needed and balance the bike using the directional controls. When you leave a ramp, pay attention to the bike's position before it returns to the ground.",
+          "Try completing a level safely before concentrating on a faster finish time. Once you know where the difficult parts are, you can adjust your speed and choose appropriate moments for stunts."
+        ]
+      },
+      {
+        "heading": "Tips for faster Moto X3M levels",
+        "bullets": [
+          "Look ahead to moving platforms and changes in the track.",
+          "Control your speed before launching from a ramp.",
+          "Use the balance controls in the air to prepare for a stable landing.",
+          "Learn the level layout before chasing a better star result."
+        ]
+      },
+      {
+        "heading": "Stunts, checkpoints and stars",
+        "paragraphs": [
+          "Many Moto X3M editions reward quick completion with stars. Well-timed flips can also affect the displayed finish time, so they can be useful once you are comfortable with the controls. However, a poorly timed stunt may cost more time than it saves.",
+          "If you crash, the game may allow you to restart from a checkpoint or replay the level. Watch your completion time and try to improve it on the next attempt."
+        ]
+      },
+      {
+        "heading": "Play Moto X3M in your browser",
+        "paragraphs": [
+          "The embedded player above offers a browser-based experience. Click inside the game to activate the controls, and use the fullscreen button for a larger view if available. The exact number of levels and features can vary by host or game build."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the Moto X3M controls?",
+        "a": "Accelerate with up, brake with down, and lean using the left and right controls."
+      },
+      {
+        "q": "How can I earn more stars?",
+        "a": "Try completing the course faster while avoiding unnecessary crashes."
+      },
+      {
+        "q": "Do flips help my time?",
+        "a": "Some Moto X3M versions give time bonuses for successful flips."
+      },
+      {
+        "q": "Can I restart a level?",
+        "a": "Use the in-game restart or checkpoint option when available."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "moto-x3m-2",
+        "reason": "Continue with a different set of stunt tracks."
+      },
+      {
+        "slug": "moto-x3m-3",
+        "reason": "Try the summer-themed Pool Party edition."
+      },
+      {
+        "slug": "drive-mad-2",
+        "reason": "Test vehicle balance on a physics-based obstacle course."
+      }
+    ]
   },
   {
     "slug": "drive-mad",
@@ -1026,6 +1149,14 @@
       {
         "slug": "escape-road",
         "reason": "Try an arcade driving game with a different objective."
+      },
+      {
+        "slug": "moto-x3m-2",
+        "reason": "Apply momentum-control skills to motorbike stunt tracks."
+      },
+      {
+        "slug": "moto-x3m-3",
+        "reason": "Explore the summer-themed motorcycle challenge."
       }
     ]
   },
@@ -1036,5 +1167,449 @@
     "status": "draft",
     "embed_url": "",
     "thumbnail": "assets/images/drive-mad-3.webp"
+  },
+  {
+    "slug": "subway-surfers",
+    "name": "Subway Surfers",
+    "category": "arcade",
+    "status": "published",
+    "embed_url": "https://files.gamezhero.com/game/905/1d1/9051d1173be765fb/data/index.html",
+    "seo_title": "Subway Surfers Unblocked – Play Online",
+    "h1": "Subway Surfers Unblocked – Play Online",
+    "description": "Play Subway Surfers online, dodge trains and barriers, collect coins and practice lane changes, jumps and rolls to improve your run.",
+    "tagline": "An arcade runner full of lane changes and quick decisions.",
+    "thumbnail": "assets/images/subway-surfers.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Switch lanes left or right."
+      },
+      {
+        "keys": "↑",
+        "action": "Jump over obstacles."
+      },
+      {
+        "keys": "↓",
+        "action": "Roll underneath barriers."
+      },
+      {
+        "keys": "Swipe",
+        "action": "Use directional swipes if the player supports touch."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Endless runner"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Survive, collect coins and improve your score"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Subway Surfers?",
+        "paragraphs": [
+          "Subway Surfers is a fast-moving arcade runner set along railway tracks. Your character moves forward automatically while you decide how to avoid trains, barriers and other obstacles. The run becomes more demanding as the pace increases, so reliable lane changes and well-timed jumps are important.",
+          "Coins and other collectible rewards give you additional goals during each attempt. Although the temptation is to collect everything, staying on a safe path is often the better choice. Each run offers a new chance to improve your timing and beat your previous score."
+        ]
+      },
+      {
+        "heading": "How to play Subway Surfers online",
+        "paragraphs": [
+          "Click the game player and start a run. Use left and right to choose a lane, jump to clear suitable obstacles and roll when you need to pass underneath a barrier. Watch the track beyond your character instead of focusing only on the closest collectible.",
+          "The easiest way to improve is to make one deliberate move at a time. Once you have a safe route, look ahead for the next obstacle. On compatible touch devices, the game may accept swipes instead of keyboard inputs."
+        ]
+      },
+      {
+        "heading": "Tips for a higher Subway Surfers score",
+        "bullets": [
+          "Look ahead at approaching obstacles and available lanes.",
+          "Keep your lane changes deliberate rather than switching constantly.",
+          "Collect coins only when the route is safe.",
+          "Use each run to practice the type of obstacle that caused your last mistake."
+        ]
+      },
+      {
+        "heading": "Coins, power-ups and progression",
+        "paragraphs": [
+          "Subway Surfers combines endless running with collectible rewards and unlockable content. Depending on the version, coins may be used for different characters or in-game equipment, and temporary power-ups can change how a run plays out. Explore the menu in the embedded player to see the options it offers.",
+          "The safest way to build a longer run is to become comfortable with the basic controls before relying on any rewards or temporary advantages."
+        ]
+      },
+      {
+        "heading": "Play Subway Surfers in your browser",
+        "paragraphs": [
+          "The game player is embedded above. Give it focus with a click if the keyboard does not respond, and use the fullscreen or reload buttons when needed. The exact version, available features and touch controls depend on the external player."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the main goal of Subway Surfers?",
+        "a": "Continue running, avoid obstacles and try to improve your score."
+      },
+      {
+        "q": "How do I jump and roll?",
+        "a": "Use the up arrow to jump and down arrow to roll in a supported desktop player."
+      },
+      {
+        "q": "Does Subway Surfers have a finish line?",
+        "a": "The core game is an endless runner, so a run continues until it ends."
+      },
+      {
+        "q": "Can I play Subway Surfers on a phone?",
+        "a": "The page is responsive, but touch support depends on the embedded version."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Try high-speed obstacle avoidance on a rolling track."
+      },
+      {
+        "slug": "run-3",
+        "reason": "Explore a running game based on jumping through space tunnels."
+      },
+      {
+        "slug": "speed-stars",
+        "reason": "Shift from dodging obstacles to rhythm-based sprinting."
+      }
+    ]
+  },
+  {
+    "slug": "speed-stars",
+    "name": "Speed Stars",
+    "category": "arcade",
+    "status": "published",
+    "embed_url": "https://epicfreegames78.github.io/speed-stars/",
+    "seo_title": "Speed Stars Unblocked – Play Track Racing Online",
+    "h1": "Speed Stars Unblocked – Play Track Racing Online",
+    "description": "Play Speed Stars online, build a steady running rhythm, improve your virtual sprint timing and aim for a faster finish.",
+    "tagline": "Find your rhythm and challenge your personal best.",
+    "thumbnail": "assets/images/speed-stars.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Alternate the left and right stride inputs."
+      },
+      {
+        "keys": "Touch",
+        "action": "Tap opposite sides rhythmically when supported."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Physics-based sprint game"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Improve race time and running rhythm"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Speed Stars?",
+        "paragraphs": [
+          "Speed Stars is a track-running game built around the timing of your inputs. Instead of holding a button to sprint, you coordinate consecutive steps to help your virtual athlete build and maintain speed. The physics-based movement makes consistency just as important as how quickly you press the controls.",
+          "A good run begins with a rhythm you can maintain. When your steps become uneven, the character may slow down or lose balance. That makes the game a test of concentration and repetition as well as speed."
+        ]
+      },
+      {
+        "heading": "How to play Speed Stars",
+        "paragraphs": [
+          "Start a race inside the game player. On keyboard versions, alternate the left and right movement inputs in a steady pattern. Begin at a pace that feels controlled, then increase it gradually if the runner stays balanced.",
+          "Compare the result of each attempt with your previous time. If pressing faster makes the runner less stable, return to a consistent rhythm before trying again. Follow any start prompts or event-specific controls shown in the embedded version."
+        ]
+      },
+      {
+        "heading": "Speed Stars timing tips",
+        "bullets": [
+          "Practice alternating inputs evenly instead of pressing both controls at once.",
+          "Find a steady rhythm before attempting to accelerate your tapping.",
+          "Watch your runner's movement and make gradual timing changes.",
+          "Repeat the same event to compare your progress fairly."
+        ]
+      },
+      {
+        "heading": "Race types and personal records",
+        "paragraphs": [
+          "Speed Stars rewards players who improve their times through repeated practice. Different editions of the game may offer several race distances, event options or opponents. Check the in-game menus to see which features are available in the player on this page.",
+          "Shorter attempts are a useful way to learn the controls because you can test a new rhythm and quickly compare the outcome. Your best result gives you a clear target for later runs."
+        ]
+      },
+      {
+        "heading": "Play Speed Stars online",
+        "paragraphs": [
+          "The embedded game can be opened above using a supported browser. Click inside the player if keyboard input is not being recognized. Touch controls, race modes and other features vary by game edition and device."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What makes Speed Stars different from other running games?",
+        "a": "It emphasizes alternating stride inputs and rhythm rather than simply steering around obstacles."
+      },
+      {
+        "q": "How can I run faster in the game?",
+        "a": "Build a consistent sequence of steps and gradually improve your timing."
+      },
+      {
+        "q": "Why does the runner lose balance?",
+        "a": "Uneven input timing can interrupt the virtual athlete's movement."
+      },
+      {
+        "q": "Can I play Speed Stars on mobile?",
+        "a": "Touch input may be available depending on the embedded edition."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "subway-surfers",
+        "reason": "Try a faster obstacle-based runner."
+      },
+      {
+        "slug": "slope",
+        "reason": "Practice reacting to a changing 3D course."
+      },
+      {
+        "slug": "moto-x3m",
+        "reason": "Try a different physics-based timing challenge on a motorbike."
+      }
+    ]
+  },
+  {
+    "slug": "moto-x3m-2",
+    "name": "Moto X3M 2",
+    "category": "arcade",
+    "status": "published",
+    "embed_url": "https://moto-x3mgame.github.io/a8/moto-x3m-2/",
+    "seo_title": "Moto X3M 2 Unblocked – Play Online",
+    "h1": "Moto X3M 2 Unblocked – Play Online",
+    "description": "Play Moto X3M 2 online, navigate demanding stunt-bike courses, control your landings and work toward faster finishes and more stars.",
+    "tagline": "New stunt courses for careful riders and high-score chasers.",
+    "thumbnail": "assets/images/moto-x3m-2.webp",
+    "controls": [
+      {
+        "keys": "↑ / W",
+        "action": "Accelerate when supported."
+      },
+      {
+        "keys": "↓ / S",
+        "action": "Brake or slow down."
+      },
+      {
+        "keys": "← / →",
+        "action": "Lean and balance the bike."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Motorbike stunt game"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Complete levels and improve time-based scores"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Moto X3M 2?",
+        "paragraphs": [
+          "Moto X3M 2 continues the motorbike stunt challenge with a new collection of tracks and obstacles. You guide a motorcycle across uneven terrain while controlling its acceleration, braking and balance. Completing the course requires careful judgment, especially before unpredictable jumps and narrow landing areas.",
+          "If you are familiar with Moto X3M, the basic controls will feel familiar. The main task is learning the new course layouts and finding reliable ways to complete them at speed."
+        ]
+      },
+      {
+        "heading": "How to play Moto X3M 2",
+        "paragraphs": [
+          "Start an available level in the embedded player. Press the acceleration control to move forward and slow down before sections where the bike could become unstable. While airborne, use your balance inputs to bring the bike into a suitable landing position.",
+          "Instead of treating every obstacle as a race to maximum speed, look for a controlled approach that lets you carry momentum into the next section. Replay a difficult level to learn which movements give you better results."
+        ]
+      },
+      {
+        "heading": "Moto X3M 2 strategy tips",
+        "bullets": [
+          "Prepare for the next obstacle while completing the current one.",
+          "Adjust the bike's angle before the wheels touch down.",
+          "Practice tricky ramps separately before attempting a fast full run.",
+          "Aim for consistent completions before experimenting with extra flips."
+        ]
+      },
+      {
+        "heading": "Level progression and star ratings",
+        "paragraphs": [
+          "Timed challenges encourage players to revisit completed levels and improve their results. In editions that offer star ratings, a faster completion can earn more stars and may unlock additional options. Check the in-game menu for the available level and vehicle selections.",
+          "The value of this scoring system is that it gives you a concrete goal after finishing a course. You can experiment with one different action and see whether it produces a faster time."
+        ]
+      },
+      {
+        "heading": "Play Moto X3M 2 online",
+        "paragraphs": [
+          "Use the game frame above to begin. The toolbar includes fullscreen and reload controls. If the game does not respond to keyboard inputs, click inside it first. Actual controls, level availability and mobile support depend on the supplied game build."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Moto X3M 2 different from Moto X3M?",
+        "a": "It uses the familiar stunt-bike gameplay while offering a different set of courses."
+      },
+      {
+        "q": "How do I balance the motorcycle?",
+        "a": "Use the left and right arrows to adjust the bike's angle."
+      },
+      {
+        "q": "How do I improve my star score?",
+        "a": "Complete the level in less time, prioritizing stable landings and smooth progress."
+      },
+      {
+        "q": "Do I need to download Moto X3M 2?",
+        "a": "This page provides an embedded browser player when your device and network support it."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "moto-x3m",
+        "reason": "Practice the original stunt-bike challenge."
+      },
+      {
+        "slug": "moto-x3m-3",
+        "reason": "Explore the Pool Party edition with summer-themed obstacles."
+      },
+      {
+        "slug": "speed-stars",
+        "reason": "Try a different game based on timing and improving personal records."
+      }
+    ]
+  },
+  {
+    "slug": "moto-x3m-3",
+    "name": "Moto X3M 3 (Pool Party)",
+    "category": "arcade",
+    "status": "published",
+    "embed_url": "https://moto-x3mgame.github.io/a/moto-x3m-pool-party",
+    "seo_title": "Moto X3M Pool Party Unblocked – Play Bike Stunts Online",
+    "h1": "Moto X3M Pool Party Unblocked – Play Bike Stunts Online",
+    "description": "Play the Moto X3M Pool Party edition online, ride through waterpark-themed stunt courses, balance your motorbike and work toward faster finishes.",
+    "tagline": "Summer-themed stunt biking with tricky ramps and hazards.",
+    "thumbnail": "assets/images/moto-x3m-3.webp",
+    "controls": [
+      {
+        "keys": "↑ / W",
+        "action": "Accelerate when supported."
+      },
+      {
+        "keys": "↓ / S",
+        "action": "Brake or slow down."
+      },
+      {
+        "keys": "← / →",
+        "action": "Lean and balance the bike."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Motorbike stunt game"
+      },
+      {
+        "label": "Edition",
+        "value": "Moto X3M Pool Party"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Finish themed tracks and improve your time"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "About the Moto X3M Pool Party edition",
+        "paragraphs": [
+          "The embedded game on this page is Moto X3M Pool Party, a summer-themed entry in the Moto X3M series. It features bike stunt courses in colorful poolside and waterpark settings, with obstacles that require the same balance and timing skills as other games in the series.",
+          "If you arrived looking for Moto X3M 3, note that the game player on this page is titled Moto X3M Pool Party. It is commonly presented as Moto X3M 5 Pool Party, rather than the third numbered installment. This guide describes the Pool Party edition."
+        ]
+      },
+      {
+        "heading": "How to play Moto X3M Pool Party",
+        "paragraphs": [
+          "Start a course inside the game and accelerate with the forward control. Use braking to manage your approach to obstacles, and adjust the bike's tilt when traveling over ramps and drops. The aim is to keep moving while preparing for stable landings.",
+          "You can try a stunt when a jump gives you enough room, but focus first on reaching the end of the course. Once you understand the timing of a section, work on finishing it with less hesitation."
+        ]
+      },
+      {
+        "heading": "Tips for Pool Party tracks",
+        "bullets": [
+          "Observe moving obstacles before entering their path.",
+          "Choose a manageable speed when a landing looks difficult.",
+          "Use controlled balance adjustments to prepare your wheels for the next surface.",
+          "Replay a level to find a smoother route and improve your time."
+        ]
+      },
+      {
+        "heading": "Stars, stunts and themed courses",
+        "paragraphs": [
+          "Pool Party builds on the series' time-based motorcycle challenges. Some levels reward careful use of flips alongside fast progress, while the setting introduces different visual obstacles and track arrangements. Check the game for the star targets and options in your version.",
+          "Completing a course is the first milestone. Try improving your finish times as you gain confidence with the controls and become familiar with the level design."
+        ]
+      },
+      {
+        "heading": "Play Moto X3M Pool Party online",
+        "paragraphs": [
+          "The game above opens within the browser player. Click inside the frame to activate keyboard input. Fullscreen and reload are available through the site toolbar. Device compatibility and game features can vary by the third-party player."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is this Moto X3M 3 or Pool Party?",
+        "a": "The supplied embed is specifically titled Moto X3M Pool Party. It is commonly known as the fifth themed entry in the series."
+      },
+      {
+        "q": "How do I accelerate?",
+        "a": "Use the up arrow or W if the game supports it."
+      },
+      {
+        "q": "How do I control the bike in the air?",
+        "a": "Use the left and right balance controls to adjust its position."
+      },
+      {
+        "q": "How do I earn more stars?",
+        "a": "Practice each course and aim to reduce completion time while avoiding crashes."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "moto-x3m",
+        "reason": "Try the original stunt bike game."
+      },
+      {
+        "slug": "moto-x3m-2",
+        "reason": "Explore a different set of motorcycle courses."
+      },
+      {
+        "slug": "drive-mad-2",
+        "reason": "Switch to a different vehicle-balancing challenge with winter-themed tracks."
+      }
+    ]
   }
 ]

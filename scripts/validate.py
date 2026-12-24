@@ -71,7 +71,7 @@ def validate(directory, site_url):
     if not catalog or any(not (root/(g["path"].removeprefix(prefix))/"index.html").is_file() for g in catalog): errors.append("Invalid game catalog")
     if catalog:
         # Catalog and category hubs provide crawlable links; for batches of
-        # thirteen or fewer games, every game must also link to every other game.
+        # twenty-five or fewer games, every game must also link to every other game.
         paths={g["path"] for g in catalog}
         listing=pages.get(prefix+"games/")
         if not listing or not paths.issubset(set(listing.navigation)):
@@ -82,7 +82,7 @@ def validate(directory, site_url):
             category_inbound=any(path in p.navigation for route,p in pages.items()
                                  if route.startswith(prefix+"categories/") and route!=prefix+"categories/")
             if not category_inbound: errors.append(path+": no category link to game")
-            if len(paths)<=13 and not (paths-{path}).issubset(set(page.navigation)):
+            if len(paths)<=25 and not (paths-{path}).issubset(set(page.navigation)):
                 errors.append(path+": missing direct links to other published games")
             if not any(path in p.navigation for route,p in pages.items() if route!=path):
                 errors.append(path+": orphan game")
