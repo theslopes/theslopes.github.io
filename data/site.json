@@ -1,7 +1,7 @@
 {
   "name": "Slope",
   "language": "en",
-  "base_url": "",
+  "base_url": "https://theslopes.github.io/",
   "homepage": "slope",
   "categories": [
     {
@@ -19,5 +19,6 @@
       "name": "Racing games",
       "description": "Driving and racing challenges that reward control, timing and skill."
     }
-  ]
+  ],
+  "google_site_verification": ""
 }

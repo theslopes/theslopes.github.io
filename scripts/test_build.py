@@ -3,7 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 from build import build, load
-from validate import validate
+from validate import validate, is_google_verification
 
 class RenderedPage(HTMLParser):
     def __init__(self, filename):
@@ -59,6 +59,7 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
         category_routes={prefix+"categories/"+c["slug"]+"/" for c in site["categories"]}
         expected_logo=int((Path(__file__).resolve().parents[1]/"assets/images/slope-logo.webp").is_file())
         for f in out.rglob("*.html"):
+            if is_google_verification(f,out): continue
             page=RenderedPage(f)
             assert set(page.category_nav)==category_routes and len(page.category_nav)==3, "Header categories missing"
             assert prefix+"games/" not in page.header_links, "All games link should not appear in header"
@@ -81,6 +82,17 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
                 assert actual==expected, "Related artwork incorrect"
             else:
                 assert not actual, "Game artwork should not appear outside category pages and Related Games"
+        for path in ("about/","privacy/","dmca/"):
+            assert (out/path/"index.html").is_file(), "Policy route missing"
+            assert (url+path) in (out/"sitemap.xml").read_text(), "Policy missing from sitemap"
+        source_verification=Path(__file__).resolve().parents[1]/"verification"
+        for src in source_verification.glob("google*.html"):
+            dst=out/src.name
+            assert dst.is_file() and dst.read_bytes()==src.read_bytes(), "Verification file not copied exactly"
+            assert src.name not in (out/"sitemap.xml").read_text(), "Verification file must not be indexed in sitemap"
+        token=site.get("google_site_verification","")
+        if token:
+            assert f'<meta name="google-site-verification" content="{token}">' in (out/"index.html").read_text()
         for g in games:
             if g["slug"] == site["homepage"]:
                 assert (out/"index.html").exists()
@@ -89,4 +101,4 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
             assert target.exists() == (g["status"]=="published"), "Draft exclusion / published page failed: "+g["slug"]
         for c in site["categories"]:
             assert (out/"categories"/c["slug"]/"index.html").exists()
-print("PASS: both GitHub Pages URL types, category links, single header logo, category card artwork, related tiles after content, article images excluded and draft exclusion.")
+print("PASS: both GitHub Pages URL types, category links, single header logo, category card artwork, related tiles after content, article images excluded, policy links, sitemap and verification support.")

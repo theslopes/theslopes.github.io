@@ -1,5 +1,5 @@
-# Slope — v0.7
-Fourteen published game pages, three category routes, original gameplay guides, related games, editorial cross-links, supplied branding support and GitHub Pages deployment.
+# Slope — v0.8
+Fourteen published game pages, three category routes, original gameplay guides, related games, editorial cross-links, supplied branding support, a responsive shared footer, policy pages, and GitHub Pages deployment.
 
 ## Before you publish
 - Choose your public organization name. Example: slope-unblocked.
@@ -18,7 +18,7 @@ Fourteen published game pages, three category routes, original gameplay guides, 
    If it is completely empty, initialize it with a README first (or create one using Add file).
 3. Open Settings > Pages. Under Build and deployment, set Source to GitHub Actions.
 4. Return to Code > Add file > Upload files. Upload the contents of the extracted directory,
-   NOT the outer directory itself. Preserve folders: assets, data, scripts, templates.
+   NOT the outer directory itself. Preserve folders: assets, data, scripts, templates, verification.
    If replacing the initial README, confirm the replacement.
    Use commit message: feat: initialize Slope website and static SEO build
 5. IMPORTANT: Ensure the hidden .github/workflows/deploy.yml file is uploaded with the exact
@@ -30,7 +30,7 @@ Fourteen published game pages, three category routes, original gameplay guides, 
 6. Open the Actions tab and select Build and deploy Slope Play (existing workflow name). If no run starts, choose
    Run workflow, select main and click Run workflow. Wait for both build and deploy to pass.
 7. Open Settings > Pages and visit the published website link. The pipeline gets the final
-   canonical site address from GitHub; there is no domain value for you to edit.
+   canonical site address from GitHub; the local build default is https://theslopes.github.io/.
 8. Test the game loads; verify its license/embedding permission, keyboard controls, fullscreen,
    reload, search and favorites on desktop and mobile. Check provider content and policies.
    Send screenshots if anything doesn't work.
@@ -54,11 +54,43 @@ Related Games grid, prioritizing its category, and has contextual editorial
 links. The grid supports up to 24 other games before selecting a subset.
 Category pages and the all-games directory provide additional crawlable
 links. All three categories are populated and indexable. Published pages
-and indexable directories enter sitemap.xml; about, privacy, drafts, 404
-and the blog placeholder do not.
-Use the final GitHub Pages site URL as the Search Console URL-prefix property
-and submit sitemap.xml. For a project-site URL /Slope/, robots.txt is within that
-path and is not a host-level robots file; the root organization site is preferred.
+and indexable directories enter sitemap.xml, including About Us, Privacy Policy
+and DMCA Policy. Drafts, 404 and the blog placeholder do not. The current build
+contains 22 indexable canonical URLs. All three policy pages link to one another
+and to the homepage, and every content page links to them through the footer.
+The sitemap and robots.txt are generated automatically on every deployment.
+
+## Google Search Console (one-time owner verification)
+1. Navigate to https://search.google.com/search-console/ and sign in.
+2. Add a URL-prefix property for https://theslopes.github.io/ (including the final slash).
+3. Choose the HTML file verification method and download the Google-provided file.
+4. Upload the original, unchanged file into the repository's verification/ folder.
+   Commit it, wait for GitHub Actions to deploy, and open the file's public URL at
+   the website root to confirm it is available. Do not upload the file directly
+   to the repository root: the workflow publishes generated dist, not raw source.
+5. Return to Search Console and click Verify. Keep the verification file in the
+   repository, so it remains available after future deployments.
+6. In the verified property, open Sitemaps, enter sitemap.xml and click Submit.
+   The sitemap URL is https://theslopes.github.io/sitemap.xml.
+Alternative: choose HTML tag verification, copy the tag's content value into
+   google_site_verification in data/site.json, deploy and click Verify.
+Google verification requires an actual ownership credential from the account owner.
+This update does not include a fabricated token or automatically verify the account.
+
+Official Google instructions:
+- https://support.google.com/webmasters/answer/9008080
+- https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+
+## Policy pages
+The About Us and Privacy Policy describe Slope's own editorial role and its actual
+website features. They do not name external websites, but accurately disclose that
+embedded players and service operators may process data, and that game materials
+remain subject to the rights of their respective owners. The DMCA Policy describes
+notice contents but intentionally does not list a public email, as requested. It
+is informational and does not constitute a registered agent designation or claim
+of safe-harbor eligibility. Review the applicable legal requirements and provide
+a suitable copyright-notice channel before relying on it for statutory compliance.
+Official information: https://www.copyright.gov/dmca-directory/
 
 ## Upload your supplied branding and featured images
 Place these exact lowercase filenames in assets/images/ (not in the generated dist folder):
@@ -87,8 +119,8 @@ tiles. The related grid sits after all game content, directly above the footer.
 Individual game articles do not contain a featured image, while social-preview
 image metadata is retained. The All games directory remains available through
 internal links but is no longer in the header. The header shows direct links to
-all three categories with inline decorative icons. The header and footer logo appearance is unchanged
-from v0.3; no cropping or replacement is applied.
+all three categories with inline decorative icons. The header logo is unchanged from v0.3; the footer reuses the same logo.
+No cropping or replacement is applied.
 Until upload, the site uses its existing text/icon brand, SVG favicon and initial-based
 category card placeholders with no broken images.
 A 16:9 image (for example, 1200 x 675 px) is recommended for the gameplay illustrations.
@@ -111,10 +143,10 @@ code or artwork is recreated; third-party content is embedded.
 Requires Python 3.10+; no third-party Python packages.
     python3 scripts/test_build.py
     python3 scripts/build.py
-    python3 scripts/validate.py dist --base-url http://localhost:8000/
+    python3 scripts/validate.py dist --base-url https://theslopes.github.io/
     python3 -m http.server 8000 --directory dist
-Open http://localhost:8000/ in a browser. The default localhost URLs are for preview only.
-To build for a specific Pages site use:
+Open http://localhost:8000/ in a browser. Local builds use the configured canonical URL.
+To build for a different Pages site use:
     python3 scripts/build.py --base-url https://your-organization.github.io/
 Never upload generated dist or Python __pycache__ directories to the repo. The workflow generates
 the deployment artifact itself. It publishes dist, not the source files.

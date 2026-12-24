@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check generated HTML, routes, SEO metadata, sitemap, and the homepage iframe."""
-import argparse, json
+import argparse, json, re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, unquote
@@ -29,9 +29,13 @@ class Page(HTMLParser):
         for attr in ("href","src"):
             if a.get(attr): self.links.append(a[attr])
 
+def is_google_verification(file, root):
+    return (file.parent==root and bool(re.fullmatch(r"google[A-Za-z0-9_-]+\.html",file.name))
+            and file.read_text(encoding="utf-8").strip()=="google-site-verification: "+file.name)
+
 def validate(directory, site_url):
     root=directory.resolve(); url=site_url.rstrip("/")+"/"; prefix=urlparse(url).path
-    files=sorted(root.rglob("*.html")); errors=[]; indexable=set(); seen=set(); pages={}
+    files=sorted(f for f in root.rglob("*.html") if not is_google_verification(f,root)); errors=[]; indexable=set(); seen=set(); pages={}
     for file in files:
         page=Page(); page.feed(file.read_text(encoding="utf-8"))
         rel=file.relative_to(root).as_posix(); route=rel.removesuffix("index.html") if rel.endswith("index.html") else rel
@@ -86,6 +90,13 @@ def validate(directory, site_url):
                 errors.append(path+": missing direct links to other published games")
             if not any(path in p.navigation for route,p in pages.items() if route!=path):
                 errors.append(path+": orphan game")
+    # Site-information routes must be reachable from every normal content page.
+    policy_paths={prefix+"about/",prefix+"privacy/",prefix+"dmca/"}
+    for route,page in pages.items():
+        if not policy_paths.issubset(set(page.navigation)):
+            errors.append(route+": missing site policy link")
+    if not policy_paths.issubset(pages):
+        errors.append("Missing one or more site policy pages")
     if errors: raise SystemExit("\n".join(errors))
     print(f"PASS: {len(files)} pages; all internal asset/page links, metadata, canonicals, sitemap, game order and no outbound links validated.")
 if __name__=="__main__":

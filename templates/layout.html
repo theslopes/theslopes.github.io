@@ -13,7 +13,7 @@
 </head>
 <body data-base="$base">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="nav wrap">
       <a class="brand" href="$base" aria-label="$brand home">$brand_content</a>
       <nav class="nav-links" aria-label="Main navigation">
@@ -29,10 +29,29 @@
   <main id="main" class="wrap $main_class">
     $body
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner">
-    <div><a class="brand footer-brand" href="$base">$brand_content</a><p>Browser games &amp; gameplay guides.</p></div>
-    <nav aria-label="Footer navigation"><a href="${base}games/">Games</a><a href="${base}categories/">Categories</a><a href="${base}about/">About</a><a href="${base}privacy/">Privacy</a>$blog_link</nav>
-  </div></footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-identity">
+        <a class="brand footer-brand" href="$base" aria-label="$brand home">$brand_content</a>
+        <p>Play browser games and discover practical gameplay guides.</p>
+      </div>
+      <nav class="footer-group" aria-label="Explore games">
+        <p class="footer-label">Explore games</p>
+        $footer_categories
+        <a href="${base}games/">All Games</a>
+      </nav>
+      <nav class="footer-group" aria-label="Site information">
+        <p class="footer-label">Site information</p>
+        <a href="${base}about/">About Us</a>
+        <a href="${base}privacy/">Privacy Policy</a>
+        <a href="${base}dmca/">DMCA Policy</a>
+      </nav>
+      <div class="footer-bottom">
+        <small>© $year $brand. Website content.</small>
+        <a class="footer-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
   <dialog id="game-dialog" aria-labelledby="dialog-heading">
     <div class="dialog-heading"><h2 id="dialog-heading">Find a game</h2><button type="button" class="icon-btn" id="dialog-close" aria-label="Close">×</button></div>
     <label class="sr-only" for="game-search">Search games</label>
