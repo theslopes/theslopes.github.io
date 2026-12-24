@@ -27,4 +27,44 @@ dialog{width:min(520px,calc(100% - 32px));max-height:80vh;border:1px solid var(-
 @container (max-width:540px){.player-toolbar{padding:8px;gap:5px}.player-actions{gap:5px}.player-actions .tool-label{display:none}.tool-btn{padding:5px 9px;min-width:33px}}
 
 /* v0.3: supplied brand and game images */
-.brand-logo{display:block;width:auto;max-width:145px;height:38px;object-fit:contain}.footer-brand .brand-logo{height:30px;max-width:130px}.article-featured{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--card2)}.article-featured img{display:block;width:100%;height:auto}.editorial-links a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.editorial-links li+li{margin-top:7px}@media(max-width:520px){.brand-logo{height:31px;max-width:116px}}
+.brand-logo{display:block;width:auto;max-width:145px;height:38px;object-fit:contain}.footer-brand .brand-logo{height:30px;max-width:130px}.editorial-links a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.editorial-links li+li{margin-top:7px}@media(max-width:520px){.brand-logo{height:31px;max-width:116px}}
+
+/* v0.4.1: responsive category navigation and high-contrast game cards. */
+.nav{grid-template-columns:auto minmax(0,1fr) auto;gap:16px;min-height:70px}
+.nav-links{justify-content:center;flex-wrap:wrap;gap:4px 18px;line-height:1.45;color:#e0e9e4;font-size:.88rem}
+.nav-links a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:3px 0;white-space:nowrap;font-weight:600}
+.nav-links .category-icon{flex:none;color:var(--green);width:18px;height:18px}
+.nav-links a[aria-current=page]{color:var(--green)}
+.nav-actions{width:auto}
+.search-trigger{width:165px}
+.game-card{color:#f5faf7;background:#172128;border-color:#384952}
+.game-card-info{min-width:0;padding:14px 16px;background:#172128}
+.game-card-info h3{color:#f5faf7;font-size:1.05rem;font-weight:750;letter-spacing:-.015em;line-height:1.35;overflow-wrap:anywhere}
+.game-card-info p{color:#d1ddd6;font-size:.85rem;line-height:1.45;margin-top:4px;font-weight:500}
+.game-card:hover .game-card-info h3,.game-card:focus-visible .game-card-info h3{color:#99f3bd}
+.game-card--compact{flex-direction:row;align-items:center;gap:11px;padding:13px;min-height:80px}
+.game-card--compact .game-card-info{padding:0;flex:1;background:transparent}
+.card-game-icon{display:grid;place-items:center;flex:none;width:34px;height:34px;border:1px solid #3b6951;background:#1b382a;border-radius:9px;color:#a6f0bd}
+.card-game-icon .category-icon{width:21px;height:21px}
+.card-go{flex:none;color:#b0f5c4;font-size:1.06rem;line-height:1}
+.game-card--visual .game-art{position:relative;aspect-ratio:16/9;height:auto;min-height:0;overflow:hidden;border-bottom:1px solid #384952}
+.game-card--visual .game-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.game-card--visual .game-card-info{min-height:74px;position:relative;z-index:1}
+@media(max-width:1080px){
+  .nav{grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:10px 0}
+  .nav-links{grid-column:1/-1;grid-row:2;gap:0 20px;padding:1px 0}
+  .nav-actions{grid-column:2;grid-row:1;justify-self:end}
+  .nav-links a{min-height:38px}
+}
+@media(max-width:520px){
+  .nav{gap:4px 8px}
+  .nav-links{gap:0 12px;font-size:.77rem}
+  .nav-links a{gap:4px;min-height:36px}
+  .nav-links .category-icon{width:15px;height:15px}
+  .search-trigger{width:clamp(94px,32vw,142px)}
+  .game-grid--compact{grid-template-columns:1fr;gap:9px}
+  .game-card--compact{min-height:68px;padding:11px}
+  .game-card--visual .game-card-info{padding:11px;min-height:70px}
+  .game-card-info h3{font-size:1rem}
+  .game-card-info p{font-size:.8rem}
+}

@@ -63,6 +63,19 @@ def build(out: Path, base_url: str | None = None):
     def game_path(g): return "" if g["slug"]==home else "games/"+g["slug"]+"/"
     def cat_path(c): return "categories/"+c["slug"]+"/"
     def pathurl(path): return base+path
+    # Lightweight decorative line icons, rendered inline: no icon-font or CDN.
+    category_paths={
+        "running": '<circle cx="15.5" cy="4.5" r="2"/><path d="m7 8 4-2 3 4 4 1 3-2M11 10l-3 5H3m7-2 4 3 2 5M8 15l-3 5"/>',
+        "arcade": '<rect x="2.5" y="6.5" width="19" height="11" rx="4"/><path d="M6 12h6m-3-3v6m7.5-3h.01m3-2h.01"/>',
+        "racing": '<path d="M4 21V3m0 2c3-4 7 4 11 0 2-2 4-1 5 0v11c-3-3-7 1-10-1-3-2-4-3-6-1M4 10c3-4 7 4 11 0 2-2 4-1 5 0m-9-5v10m5-8v8"/>'
+    }
+    def category_icon(slug):
+        paths=category_paths.get(slug,'<circle cx="12" cy="12" r="8"/>')
+        return '<svg class="category-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+paths+'</svg>'
+    def category_nav(path):
+        return ''.join(f'<a class="nav-category" href="{esc(pathurl(cat_path(c)))}"'+
+                       (' aria-current="page"' if path==cat_path(c) else '')+
+                       '>'+category_icon(c["slug"])+'<span>'+esc(c["name"].title())+'</span></a>' for c in cats)
     canonical_urls=[]
     def available_asset(path):
         return bool(path and (ROOT / path).is_file())
@@ -91,16 +104,27 @@ def build(out: Path, base_url: str | None = None):
             seo.append('<meta name="twitter:image" content="'+esc(url+image)+'">')
         if schema:
             seo.append('<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")+'</script>')
-        page=template("layout.html",language=esc(site["language"]),title=esc(title),description=esc(desc),seo="\n  ".join(seo),base=esc(base),brand=esc(site["name"]),main_class=main_class,body=body,blog_link="",favicon=favicon,brand_content=brand_content)
+        page=template("layout.html",language=esc(site["language"]),title=esc(title),description=esc(desc),seo="\n  ".join(seo),base=esc(base),brand=esc(site["name"]),main_class=main_class,body=body,blog_link="",favicon=favicon,brand_content=brand_content,category_nav=category_nav(path))
         filename.parent.mkdir(parents=True,exist_ok=True);filename.write_text(page,encoding="utf-8")
         if index: canonical_urls.append(canonical)
-    def game_card(g):
+    def game_card(g, show_image=False):
+        name=esc(g["name"])
+        label=esc(category[g["category"]]["name"].title())
+        href=esc(pathurl(game_path(g)))
+        icon=category_icon(g["category"])
+        if not show_image:
+            return (f'<a class="game-card game-card--compact" href="{href}">'
+                    f'<span class="card-game-icon">{icon}</span>'
+                    f'<div class="game-card-info"><h3>{name}</h3><p>{label}</p></div>'
+                    '<span class="card-go" aria-hidden="true">→</span></a>')
         if available_asset(g.get("thumbnail")):
-            artwork=f'<img src="{esc(base+g["thumbnail"])}" alt="" width="320" height="180" loading="lazy">'
+            artwork=f'<img src="{esc(base+g["thumbnail"])}" alt="" width="320" height="180" loading="lazy" decoding="async">'
         else:
             artwork=f'<span aria-hidden="true">{esc(g["name"][:2].upper())}</span>'
-        return f'<a class="game-card" href="{esc(pathurl(game_path(g)))}"><div class="game-art">{artwork}</div><div class="game-card-info"><h3>{esc(g["name"])}</h3><p>{esc(category[g["category"]]["name"])}</p></div></a>'
-    def cards(rows): return '<div class="game-grid">'+''.join(map(game_card,rows))+"</div>"
+        return f'<a class="game-card game-card--visual" href="{href}"><div class="game-art">{artwork}</div><div class="game-card-info"><h3>{name}</h3><p>{label}</p></div></a>'
+    def cards(rows, show_image=False):
+        grid_class="game-grid--visual" if show_image else "game-grid--compact"
+        return f'<div class="game-grid {grid_class}">'+''.join(game_card(g,show_image) for g in rows)+"</div>"
     def cat_card(c):
         count=sum(g["category"]==c["slug"] for g in published)
         label=f"{count} playable game"+("s" if count!=1 else "") if count else "Games coming soon"
@@ -122,9 +146,6 @@ def build(out: Path, base_url: str | None = None):
         controls=''.join('<div class="control-row"><kbd>'+esc(c["keys"])+'</kbd><p>'+esc(c["action"])+'</p></div>' for c in g["controls"])
         facts=''.join('<div><dt>'+esc(f["label"])+'</dt><dd>'+esc(f["value"])+'</dd></div>' for f in g["facts"])
         links=''.join('<a href="'+esc(pathurl(cat_path(c)))+'">'+esc(c["name"])+'<span aria-hidden="true">→</span></a>' for c in cats)
-        featured=""
-        if available_asset(g.get("thumbnail")):
-            featured=f'<figure class="article-featured"><img src="{esc(base+g["thumbnail"])}" alt="{esc(g["name"]+" featured illustration")}" loading="lazy"></figure>'
         editorial_items=[]
         for item in g.get("related_editorial",[]):
             target=next((x for x in published if x["slug"]==item["slug"] and x!=g),None)
@@ -137,14 +158,14 @@ def build(out: Path, base_url: str | None = None):
             ratio = native_width / native_height
             max_width = min(880, round(500 * ratio))
             player_style = f' style="--player-aspect:{ratio:.8f};--player-max-width:{max_width}px"'
-        body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),player_style=player_style,native_width=native_width,native_height=native_height,frame_width=native_width or 960,frame_height=native_height or 540,slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links,featured=featured,editorial=editorial)
+        body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),player_style=player_style,native_width=native_width,native_height=native_height,frame_width=native_width or 960,frame_height=native_height or 540,slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links,editorial=editorial)
         schema={"@context":"https://schema.org","@type":"WebPage","name":g["h1"],"description":g["description"],"url":url+game_path(g),"inLanguage":site["language"],"mainEntity":{"@type":"VideoGame","name":g["name"],"genre":category[g["category"]]["name"]}}
         write_page(game_path(g),g["seo_title"],g["description"],body,main_class="game-main",schema=schema,image=g.get("thumbnail"))
     write_page("games/","All browser games | "+site["name"],"Browse our playable browser games.",listing("All games","Choose a game to play in your browser.",cards(published)),index=len(published)>1)
     write_page("categories/","Game categories | "+site["name"],"Browse running, arcade and racing games.",listing("Game categories","Find games by category.",cat_cards()),index=len(published)>1)
     for c in cats:
         rows=[g for g in published if g["category"]==c["slug"]]
-        content=cards(rows) if rows else '<p class="empty">Games in this category are in preparation. <a href="'+esc(base)+'">Play Slope while you wait.</a></p>'
+        content=cards(rows,show_image=True) if rows else '<p class="empty">Games in this category are in preparation. <a href="'+esc(base)+'">Play Slope while you wait.</a></p>'
         write_page(cat_path(c),c["name"]+" | "+site["name"],c["description"],listing(c["name"],c["description"],content),index=sum(g["slug"]!=home for g in rows)>=1)
     write_page("about/","About | "+site["name"],"About this independent browser game directory.",listing("About","",text_card("Our website",["Slope offers browser games, gameplay tips and a convenient way to find games.","The games are embedded; this website is not the developer or official publisher of the games."])),index=False)
     write_page("privacy/","Privacy | "+site["name"],"How this site uses browser storage and third-party game embeds.",listing("Privacy","",text_card("How this site works",["This version uses browser local storage only to remember games you have marked as favorites. You can remove them using the favorite button or clear your browser site data.","Embedded games are loaded from external providers, which may receive your IP address and browser information and use their own cookies, storage or tracking. Their privacy practices may differ from ours. This site does not control third-party game behavior.","Our hosting service may process technical requests and logs under its own privacy practices. This site does not ask you to create an account or provide personal information."])),index=False)
