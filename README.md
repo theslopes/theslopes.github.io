@@ -1,4 +1,4 @@
-# Slope — v0.4.1
+# Slope — v0.5
 Six published game pages, three category routes, original gameplay guides, related games, editorial cross-links, supplied branding support and GitHub Pages deployment.
 
 ## Before you publish
@@ -68,11 +68,12 @@ Place these exact lowercase filenames in assets/images/ (not in the generated di
 
 Use actual WebP and PNG files as appropriate; do not merely rename extensions.
 The site automatically uses the logo, favicon and corresponding game images when
-they are present. Each game image appears visually only on the corresponding category page. The
-related cards and all-games directory use high-contrast compact text cards.
-Individual game pages retain social-preview image metadata but do not display
-featured images. The header shows direct links to all three categories with
-inline decorative icons. The header and footer logo appearance is unchanged
+they are present. Game images appear on their corresponding category pages and Related Games
+tiles. The related grid sits after all game content, directly above the footer.
+Individual game articles do not contain a featured image, while social-preview
+image metadata is retained. The All games directory remains available through
+internal links but is no longer in the header. The header shows direct links to
+all three categories with inline decorative icons. The header and footer logo appearance is unchanged
 from v0.3; no cropping or replacement is applied.
 Until upload, the site uses its existing text/icon brand, SVG favicon and initial-based
 category card placeholders with no broken images.

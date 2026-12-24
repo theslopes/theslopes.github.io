@@ -121,10 +121,22 @@ def build(out: Path, base_url: str | None = None):
             artwork=f'<img src="{esc(base+g["thumbnail"])}" alt="" width="320" height="180" loading="lazy" decoding="async">'
         else:
             artwork=f'<span aria-hidden="true">{esc(g["name"][:2].upper())}</span>'
-        return f'<a class="game-card game-card--visual" href="{href}"><div class="game-art">{artwork}</div><div class="game-card-info"><h3>{name}</h3><p>{label}</p></div></a>'
+        return f'<a class="game-card game-card--visual" href="{href}"><div class="game-art">{artwork}</div><div class="game-card-info"><h3>{name}</h3></div></a>'
     def cards(rows, show_image=False):
         grid_class="game-grid--visual" if show_image else "game-grid--compact"
         return f'<div class="game-grid {grid_class}">'+''.join(game_card(g,show_image) for g in rows)+"</div>"
+    def related_tile(g):
+        name=esc(g["name"])
+        href=esc(pathurl(game_path(g)))
+        if available_asset(g.get("thumbnail")):
+            artwork=f'<img src="{esc(base+g["thumbnail"])}" alt="" width="320" height="180" loading="lazy" decoding="async">'
+            caption=f'<span class="related-tile-title">{name}</span>'
+        else:
+            artwork=f'<span class="related-tile-fallback">{category_icon(g["category"])}<span>{name}</span></span>'
+            caption=""
+        return f'<a class="related-tile" href="{href}" aria-label="Play {name}">{artwork}{caption}</a>'
+    def related_tiles(rows):
+        return '<div class="related-grid">'+''.join(map(related_tile,rows))+'</div>'
     def cat_card(c):
         count=sum(g["category"]==c["slug"] for g in published)
         label=f"{count} playable game"+("s" if count!=1 else "") if count else "Games coming soon"
@@ -135,7 +147,7 @@ def build(out: Path, base_url: str | None = None):
         return '<section class="card"><h2>'+esc(heading)+"</h2>"+''.join('<p>'+esc(t)+'</p>' for t in paragraphs)+"</section>"
     for g in published:
         related_games=sorted((x for x in published if x!=g),key=lambda x:x["category"]!=g["category"])[:6]
-        related='<section class="related-section"><div class="section-heading"><h2>'+("Related games" if related_games else "Explore game categories")+'</h2><a href="'+esc(base+("games/" if related_games else "categories/"))+'">View all →</a></div>'+(cards(related_games) if related_games else cat_cards())+'</section>'
+        related='<section class="related-section"><div class="section-heading"><h2>'+("Related games" if related_games else "Explore game categories")+'</h2><a href="'+esc(base+("games/" if related_games else "categories/"))+'">View all →</a></div>'+(related_tiles(related_games) if related_games else cat_cards())+'</section>'
         sections=""
         for s in g["sections"]:
             sections+='<section class="card"><h2>'+esc(s["heading"])+'</h2>'
@@ -166,7 +178,7 @@ def build(out: Path, base_url: str | None = None):
     for c in cats:
         rows=[g for g in published if g["category"]==c["slug"]]
         content=cards(rows,show_image=True) if rows else '<p class="empty">Games in this category are in preparation. <a href="'+esc(base)+'">Play Slope while you wait.</a></p>'
-        write_page(cat_path(c),c["name"]+" | "+site["name"],c["description"],listing(c["name"],c["description"],content),index=sum(g["slug"]!=home for g in rows)>=1)
+        write_page(cat_path(c),c["name"]+" | "+site["name"],c["description"],listing(c["name"].title(),c["description"],content),index=sum(g["slug"]!=home for g in rows)>=1,main_class="listing-main category-page")
     write_page("about/","About | "+site["name"],"About this independent browser game directory.",listing("About","",text_card("Our website",["Slope offers browser games, gameplay tips and a convenient way to find games.","The games are embedded; this website is not the developer or official publisher of the games."])),index=False)
     write_page("privacy/","Privacy | "+site["name"],"How this site uses browser storage and third-party game embeds.",listing("Privacy","",text_card("How this site works",["This version uses browser local storage only to remember games you have marked as favorites. You can remove them using the favorite button or clear your browser site data.","Embedded games are loaded from external providers, which may receive your IP address and browser information and use their own cookies, storage or tracking. Their privacy practices may differ from ours. This site does not control third-party game behavior.","Our hosting service may process technical requests and logs under its own privacy practices. This site does not ask you to create an account or provide personal information."])),index=False)
     write_page("blog/","Guides | "+site["name"],"Gameplay guides are being prepared.",listing("Guides","Gameplay guides are in preparation.",'<a class="empty" href="'+esc(base)+'">Return to Slope →</a>'),index=False)

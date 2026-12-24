@@ -9,45 +9,78 @@ class RenderedPage(HTMLParser):
     def __init__(self, filename):
         super().__init__()
         self.images=[]
+        self.related_images=[]
+        self.article_images=[]
         self.category_nav=[]
+        self.header_links=[]
+        self.related_links=[]
         self.header_logos=0
+        self.events=[]
         self.in_header=False
+        self.in_article=False
+        self.in_related=False
         self.feed(filename.read_text(encoding="utf-8"))
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); classes=a.get("class","").split()
         if tag=="header": self.in_header=True
+        if tag=="article": self.in_article=True
+        if tag=="section" and "related-section" in classes:
+            self.in_related=True; self.events.append("related")
+        if tag=="footer": self.events.append("footer")
         if tag=="img":
-            self.images.append(a.get("src",""))
+            src=a.get("src",""); self.images.append(src)
             if self.in_header and "brand-logo" in classes: self.header_logos+=1
-        if self.in_header and tag=="a" and "nav-category" in classes:
-            self.category_nav.append(a.get("href",""))
+            if self.in_article: self.article_images.append(src)
+            if self.in_related: self.related_images.append(src)
+        if tag=="a":
+            href=a.get("href","")
+            if self.in_header:
+                self.header_links.append(href)
+                if "nav-category" in classes: self.category_nav.append(href)
+            if self.in_related and "related-tile" in classes:
+                assert a.get("aria-label"), "Image tile lacks accessible name"
+                self.related_links.append(href)
     def handle_endtag(self,tag):
         if tag=="header": self.in_header=False
+        if tag=="article": self.in_article=False; self.events.append("article-end")
+        if tag=="section" and self.in_related: self.in_related=False
 
 site, games = load("site.json"), load("games.json")
-# Test organization-root and personal-repository subdirectory deployment.
+# Test both GitHub Pages URL types and all published games.
 for url in ("https://example.github.io/","https://example.github.io/Slope/"):
     with tempfile.TemporaryDirectory() as d:
         out=build(Path(d)/"site",url)
         validate(out,url)
         prefix=urlparse(url).path
         published=[g for g in games if g["status"]=="published"]
+        def route(g): return "" if g["slug"]==site["homepage"] else "games/"+g["slug"]+"/"
+        page_games={route(g)+"index.html":g for g in published}
         thumbnails={prefix+g["thumbnail"] for g in published if g.get("thumbnail")}
         category_routes={prefix+"categories/"+c["slug"]+"/" for c in site["categories"]}
         expected_logo=int((Path(__file__).resolve().parents[1]/"assets/images/slope-logo.webp").is_file())
         for f in out.rglob("*.html"):
             page=RenderedPage(f)
             assert set(page.category_nav)==category_routes and len(page.category_nav)==3, "Header categories missing"
+            assert prefix+"games/" not in page.header_links, "All games link should not appear in header"
             assert page.header_logos==expected_logo, "Header must render at most one uploaded logo"
-            route=f.relative_to(out).as_posix()
-            is_category=route.startswith("categories/") and route.count("/")>=2
+            relative=f.relative_to(out).as_posix()
+            is_category=relative.startswith("categories/") and relative.count("/")>=2
             actual=set(page.images)&thumbnails
-            if not is_category:
-                assert not actual, "Featured images may only appear visually on category pages"
-            else:
-                slug=route.split("/")[1]
+            if is_category:
+                slug=relative.split("/")[1]
                 expected={prefix+g["thumbnail"] for g in published if g["category"]==slug and g.get("thumbnail") and (out/g["thumbnail"]).is_file()}
                 assert actual==expected, "Missing or incorrect category thumbnails"
+            elif relative in page_games:
+                current=page_games[relative]
+                assert not (set(page.article_images)&thumbnails), "Featured images should not appear inside the article"
+                assert page.events==["article-end","related","footer"], "Related Games must follow article and precede footer"
+                assert actual==set(page.related_images)&thumbnails, "Game artwork should be restricted to related tiles"
+                related=sorted((g for g in published if g!=current),key=lambda g:g["category"]!=current["category"])[:6]
+                assert set(page.related_links)=={prefix+route(g) for g in related}, "Related links incorrect"
+                expected={prefix+g["thumbnail"] for g in related if g.get("thumbnail") and (out/g["thumbnail"]).is_file()}
+                assert actual==expected, "Related artwork incorrect"
+            else:
+                assert not actual, "Game artwork should not appear outside category pages and Related Games"
         for g in games:
             if g["slug"] == site["homepage"]:
                 assert (out/"index.html").exists()
@@ -56,4 +89,4 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
             assert target.exists() == (g["status"]=="published"), "Draft exclusion / published page failed: "+g["slug"]
         for c in site["categories"]:
             assert (out/"categories"/c["slug"]/"index.html").exists()
-print("PASS: both GitHub Pages URL types, header category links, category-only thumbnails, single header logo and draft exclusion.")
+print("PASS: both GitHub Pages URL types, category links, single header logo, category card artwork, related tiles after content, article images excluded and draft exclusion.")

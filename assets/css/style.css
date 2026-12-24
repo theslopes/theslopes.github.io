@@ -68,3 +68,36 @@ dialog{width:min(520px,calc(100% - 32px));max-height:80vh;border:1px solid var(-
   .game-card-info h3{font-size:1rem}
   .game-card-info p{font-size:.8rem}
 }
+
+
+/* v0.5: artwork-first category cards, compact related tiles and a clean
+   end-of-article game discovery section. Existing branding is unchanged. */
+.category-page.wrap{width:min(1440px,calc(100% - 48px))}
+.category-page{padding-top:32px;padding-bottom:16px}
+.category-page .listing-heading{margin-bottom:24px}
+.category-page .game-grid--visual{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.category-page .game-card--visual{background:#16201e;border:1px solid #31423b;border-radius:12px;box-shadow:0 3px 12px #0002;min-width:0}
+.category-page .game-card--visual .game-art{border-bottom:1px solid #31423b;aspect-ratio:16/9;height:auto}
+.category-page .game-card--visual .game-art img{transform:scale(1);transition:transform .22s ease}
+.category-page .game-card--visual .game-card-info{display:flex;align-items:center;justify-content:center;min-height:56px;padding:11px 9px;background:#16201e;text-align:center}
+.category-page .game-card--visual .game-card-info h3{font-size:clamp(.93rem,1.15vw,1.08rem);font-weight:750;line-height:1.35;color:#f1f9f4;overflow-wrap:anywhere}
+.category-page .game-card--visual:hover,.category-page .game-card--visual:focus-visible{border-color:#72e7a4;box-shadow:0 7px 20px #0004}
+.category-page .game-card--visual:hover .game-art img{transform:scale(1.035)}
+.game-main .related-section{margin:36px 0 0;padding:24px 0 22px;border-top:1px solid #263a31}
+.related-section .section-heading{margin-bottom:14px}
+.related-section .section-heading h2{font-size:1.25rem}
+.related-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.related-tile{position:relative;display:block;min-width:0;aspect-ratio:16/9;overflow:hidden;border:1px solid #34483b;border-radius:10px;background:#192922;isolation:isolate;transition:border-color .16s ease,box-shadow .16s ease}
+.related-tile>img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;transition:transform .2s ease}
+.related-tile:hover,.related-tile:focus-visible{border-color:#72e7a4;box-shadow:0 5px 18px #0005}
+.related-tile:hover>img,.related-tile:focus-visible>img{transform:scale(1.035)}
+.related-tile-title{position:absolute;display:block;inset:auto 0 0;z-index:1;padding:16px 10px 8px;background:linear-gradient(transparent,#07110dee);color:#fff;font-weight:700;font-size:.9rem;line-height:1.3;opacity:0;transform:translateY(4px);transition:opacity .16s ease,transform .16s ease}
+.related-tile:hover .related-tile-title,.related-tile:focus-visible .related-tile-title{opacity:1;transform:none}
+.related-tile-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:8px;background:linear-gradient(145deg,#254738,#15241f);color:#eaffef;text-align:center;font-size:.92rem;font-weight:750;line-height:1.35}
+.related-tile-fallback .category-icon{width:28px;height:28px;color:#85eab0}
+.game-main+.site-footer{margin-top:0}
+@media(max-width:1150px){.category-page .game-grid--visual{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}}
+@media(max-width:850px){.category-page.wrap{width:calc(100% - 32px)}.category-page .game-grid--visual{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.related-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+@media(max-width:520px){.category-page.wrap{width:calc(100% - 24px)}.category-page{padding-top:24px}.category-page .game-grid--visual,.related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-page .game-card--visual .game-card-info{min-height:52px;padding:10px 7px}.category-page .game-card--visual .game-card-info h3{font-size:.92rem}.game-main .related-section{margin-top:26px;padding-top:18px;padding-bottom:18px}.related-section .section-heading h2{font-size:1.1rem}.related-tile-title{font-size:.8rem}}
+@media(hover:none){.related-tile-title{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.category-page .game-card--visual .game-art img,.related-tile,.related-tile>img,.related-tile-title{transition:none;transform:none}}
