@@ -146,7 +146,7 @@ def build(out: Path, base_url: str | None = None):
     def text_card(heading,paragraphs):
         return '<section class="card"><h2>'+esc(heading)+"</h2>"+''.join('<p>'+esc(t)+'</p>' for t in paragraphs)+"</section>"
     for g in published:
-        related_games=sorted((x for x in published if x!=g),key=lambda x:x["category"]!=g["category"])[:6]
+        related_games=sorted((x for x in published if x!=g),key=lambda x:x["category"]!=g["category"])[:12]
         related='<section class="related-section"><div class="section-heading"><h2>'+("Related games" if related_games else "Explore game categories")+'</h2><a href="'+esc(base+("games/" if related_games else "categories/"))+'">View all →</a></div>'+(related_tiles(related_games) if related_games else cat_cards())+'</section>'
         sections=""
         for s in g["sections"]:

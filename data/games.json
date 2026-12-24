@@ -643,6 +643,18 @@
       {
         "slug": "tunnel-rush",
         "reason": "Try a different reflex challenge with incoming barriers."
+      },
+      {
+        "slug": "drift-hunters",
+        "reason": "Try a more detailed 3D drifting simulator."
+      },
+      {
+        "slug": "escape-road",
+        "reason": "Explore a fictional arcade driving chase."
+      },
+      {
+        "slug": "drive-mad-2",
+        "reason": "Practice momentum control on winter-themed obstacle courses."
       }
     ]
   },
@@ -659,5 +671,370 @@
     "category": "racing",
     "status": "draft",
     "embed_url": ""
+  },
+  {
+    "slug": "drift-hunters",
+    "name": "Drift Hunters",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://htmlxm.github.io/h/drift-hunters/",
+    "seo_title": "Drift Hunters Unblocked – Play Online",
+    "h1": "Drift Hunters Unblocked – Play Online",
+    "description": "Play Drift Hunters online, practice drifting on 3D tracks, earn drift points and explore car upgrades. Learn the controls and improve your driving technique.",
+    "tagline": "Build your drift score, tune your car and take on 3D tracks.",
+    "thumbnail": "assets/images/drift-hunters.webp",
+    "controls": [
+      {
+        "keys": "W / A / S / D",
+        "action": "Accelerate, steer and brake."
+      },
+      {
+        "keys": "Arrow keys",
+        "action": "Alternative driving controls."
+      },
+      {
+        "keys": "Space",
+        "action": "Handbrake."
+      },
+      {
+        "keys": "C",
+        "action": "Change the camera view."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "3D drifting simulator"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Earn drift points and improve driving control"
+      },
+      {
+        "label": "Developer",
+        "value": "Ilya Kaminetsky"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Drift Hunters?",
+        "paragraphs": [
+          "Drift Hunters is a 3D driving simulator that rewards controlled slides rather than simply reaching the end of a race. Choose a car, enter a track and practice keeping the vehicle at a sideways angle as you travel through corners. Your performance earns drift points that can contribute to your progress in the game.",
+          "The main appeal is the freedom to practice. You can repeat a corner, adjust your technique and experiment with tuning instead of competing against a fixed timer. This makes the game suitable for players who enjoy learning how a virtual car responds to steering, acceleration and braking."
+        ]
+      },
+      {
+        "heading": "How to play Drift Hunters",
+        "paragraphs": [
+          "Open the game player on this page and select a car and track. Use the arrow keys or WASD to guide the vehicle. Start with manageable speeds until you become familiar with how the car turns. Once you can hold a stable line, practice initiating a slide at wider corners and correcting the steering as the car moves.",
+          "The handbrake can help begin a drift in the game, but holding it too long can disrupt your momentum. Focus on keeping the car moving smoothly and avoiding collisions. The camera controls can also help you find a view that makes the next section of the track easier to read."
+        ]
+      },
+      {
+        "heading": "How to improve your drift score",
+        "bullets": [
+          "Practice on the same track until you learn the corners.",
+          "Begin with smaller drift angles and build confidence gradually.",
+          "Use controlled acceleration and brief steering corrections.",
+          "Avoid collisions and unnecessary changes of direction during a drift."
+        ]
+      },
+      {
+        "heading": "Car upgrades and tuning",
+        "paragraphs": [
+          "Drift Hunters lets you explore vehicle upgrades and customization. Instead of changing every setting at once, test how a single adjustment influences the car on the same track. This is a helpful way to find a setup that matches your preferred driving style.",
+          "Collect points while you practice, then review the available garage options. The precise cars, tracks and menus available may depend on the version in the player."
+        ]
+      },
+      {
+        "heading": "Play Drift Hunters in your browser",
+        "paragraphs": [
+          "The embedded game above opens within this page. Click inside it to give your keyboard focus. You can use the fullscreen or reload buttons if needed. Browser compatibility and performance vary depending on your device, graphics support and the external game host."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the objective of Drift Hunters?",
+        "a": "Practice controlled drifts, earn points and improve your virtual car handling."
+      },
+      {
+        "q": "How do I use the handbrake?",
+        "a": "Press the spacebar in the desktop game when that control is supported."
+      },
+      {
+        "q": "Can I upgrade cars in Drift Hunters?",
+        "a": "The game includes garage, tuning and customization options; available choices depend on the version."
+      },
+      {
+        "q": "Is Drift Hunters a multiplayer race?",
+        "a": "The main game is a drifting simulator focused on practicing and improving your driving score."
+      },
+      {
+        "q": "Why does the game run slowly?",
+        "a": "Close unnecessary browser tabs and try a supported desktop browser. Rendering performance depends on your device and the game host."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "drift-boss",
+        "reason": "Try a one-button drifting challenge on a narrow track."
+      },
+      {
+        "slug": "escape-road",
+        "reason": "Switch to an arcade-style driving challenge."
+      },
+      {
+        "slug": "drive-mad-2",
+        "reason": "Test precise speed control on obstacle-filled tracks."
+      }
+    ]
+  },
+  {
+    "slug": "escape-road",
+    "name": "Escape Road",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/escape-road",
+    "seo_title": "Escape Road Unblocked – Play Online",
+    "h1": "Escape Road Unblocked – Play Online",
+    "description": "Play Escape Road online, control a car in a fictional arcade chase, navigate obstacles and aim to improve your survival time and unlock vehicles.",
+    "tagline": "A fast-paced arcade driving chase.",
+    "thumbnail": "assets/images/escape-road.webp",
+    "controls": [
+      {
+        "keys": "W / A / S / D",
+        "action": "Drive and change direction."
+      },
+      {
+        "keys": "Arrow keys",
+        "action": "Alternative driving controls."
+      },
+      {
+        "keys": "Touch",
+        "action": "Use in-game touch controls when supported."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Arcade driving"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Survive the fictional chase and collect rewards"
+      },
+      {
+        "label": "Controls",
+        "value": "Keyboard or supported touch input"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Escape Road?",
+        "paragraphs": [
+          "Escape Road is an arcade driving game built around a fictional vehicle chase. The screen follows your car as you move through a stylized environment with streets, obstacles and pursuing vehicles. The challenge is to stay in control and keep your run going while the game becomes more demanding.",
+          "Unlike a traditional circuit race, this game focuses on survival time and quick directional decisions. The stylized presentation and simple driving inputs make it easy to start, while the busy game environment rewards attention and practice."
+        ]
+      },
+      {
+        "heading": "How to play Escape Road",
+        "paragraphs": [
+          "Start a run in the embedded player above and use the arrow keys or WASD to control your virtual car. Pay attention to the game screen and the obstacles immediately ahead. If you collide or your run ends, restart and use the next attempt to practice your timing.",
+          "Rewards collected during a session may contribute to new vehicle options. Explore the game's menus to see what is available in the version you are playing. The goal is to improve your score through better control rather than simply rushing through each section."
+        ]
+      },
+      {
+        "heading": "Tips for improving your score",
+        "bullets": [
+          "Become comfortable with the game controls during the first few runs.",
+          "Pay attention to the space around the vehicle on the game screen.",
+          "Make measured inputs instead of repeatedly pressing every direction.",
+          "Learn from each ended run and compare your next score."
+        ]
+      },
+      {
+        "heading": "Vehicles and rewards",
+        "paragraphs": [
+          "Vehicle collection adds another layer of progression to Escape Road. Different unlocked vehicles let you try a variety of looks and driving responses. Use the in-game garage to discover which options are available, and try each vehicle long enough to become familiar with its controls."
+        ]
+      },
+      {
+        "heading": "Play Escape Road online",
+        "paragraphs": [
+          "The game above is embedded in the browser, so this site does not require a separate game installation. If keyboard input is not working, click inside the frame first. The game host controls availability and device-specific features, so mobile touch support may vary."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is Escape Road?",
+        "a": "It is an arcade car game in which you try to survive a fictional chase and improve your score."
+      },
+      {
+        "q": "What are the controls?",
+        "a": "Use the arrow keys or WASD on a keyboard-equipped device. Mobile versions may provide touch controls."
+      },
+      {
+        "q": "Can I unlock different vehicles?",
+        "a": "Yes, the game includes vehicle progression and rewards; check the in-game menus for available options."
+      },
+      {
+        "q": "How do I restart a run?",
+        "a": "Use the game’s restart option after a run ends, or reload the player if needed."
+      },
+      {
+        "q": "Can I play without downloading?",
+        "a": "The page provides a browser embed when your device and network support it."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "drift-hunters",
+        "reason": "Practice precise car handling and score-based drifting."
+      },
+      {
+        "slug": "drift-boss",
+        "reason": "Try a simpler driving game focused on timing."
+      },
+      {
+        "slug": "drive-mad-2",
+        "reason": "Explore a different style of driving challenge with obstacle courses."
+      }
+    ]
+  },
+  {
+    "slug": "drive-mad-2",
+    "name": "Drive Mad 2",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://play.fancade.com/5DECAAB70F71EA92",
+    "seo_title": "Drive Mad 2 Unblocked – Play Winter Edition Online",
+    "h1": "Drive Mad 2 Unblocked – Play Winter Edition Online",
+    "description": "Play Drive Mad 2 online using the Drive Mad Winter edition. Balance your vehicle, navigate winter-themed obstacles and reach the end of each track.",
+    "tagline": "Drive Mad-style obstacle courses in a winter-themed edition.",
+    "thumbnail": "assets/images/drive-mad-2.webp",
+    "controls": [
+      {
+        "keys": "Tap right",
+        "action": "Accelerate in the Fancade game."
+      },
+      {
+        "keys": "Tap left",
+        "action": "Brake or reverse."
+      },
+      {
+        "keys": "Mouse / touch",
+        "action": "Use the corresponding side of the game screen."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Physics-based driving"
+      },
+      {
+        "label": "Edition",
+        "value": "Drive Mad Winter"
+      },
+      {
+        "label": "Format",
+        "value": "Browser game"
+      },
+      {
+        "label": "Goal",
+        "value": "Reach the finish without breaking the vehicle"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Drive Mad 2?",
+        "paragraphs": [
+          "The game available on this page is Drive Mad Winter, a winter-themed Drive Mad-style driving challenge available through Fancade. You may know this version as Drive Mad 2. It features obstacle-based tracks that test how carefully you balance speed and momentum from start to finish.",
+          "Instead of steering around a conventional racetrack, you control how the vehicle accelerates and slows down as it moves across the terrain. Each attempt is a small puzzle: you must decide when to build speed, when to ease off and how to keep the vehicle stable."
+        ]
+      },
+      {
+        "heading": "How to play Drive Mad 2",
+        "paragraphs": [
+          "Open the game player and use its right-side control to accelerate. Use the left side to brake or move backward when necessary. Start with short, measured inputs as you approach slopes, gaps and other track features.",
+          "Reaching the end requires more than holding the acceleration control. Try to maintain balance and give yourself enough room to adjust the vehicle's momentum. If an attempt fails, restart using the game and try a different timing pattern."
+        ]
+      },
+      {
+        "heading": "Tips for Drive Mad Winter",
+        "bullets": [
+          "Look at upcoming changes in terrain before accelerating.",
+          "Use brief inputs when controlling a vehicle over an uneven section.",
+          "Slow down when a fast approach makes the vehicle unstable.",
+          "Repeat challenging sections to learn what momentum is required."
+        ]
+      },
+      {
+        "heading": "How this edition differs from the original Drive Mad",
+        "paragraphs": [
+          "Drive Mad Winter uses the familiar two-sided driving controls of the Drive Mad-style game, but it offers winter-themed levels with their own arrangements of terrain and obstacles. The levels are not simply the original course with new colors; treat them as separate challenges.",
+          "The controls are quick to understand, while completing a track depends on timing and careful observation. Players who like physics-based driving puzzles may enjoy experimenting with the same obstacle until they find a reliable way through it."
+        ]
+      },
+      {
+        "heading": "Play Drive Mad 2 in your browser",
+        "paragraphs": [
+          "Use the embedded Fancade player above to start the winter-themed game. Fullscreen and reload controls are provided by this website, and the availability of game features depends on the Fancade player and your device."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is this the original Drive Mad 2?",
+        "a": "The supplied player is titled Drive Mad Winter on Fancade. This page identifies that edition clearly rather than presenting it as a verified official numbered sequel."
+      },
+      {
+        "q": "How do I accelerate in Drive Mad 2?",
+        "a": "Tap or click the right side of the game's screen."
+      },
+      {
+        "q": "How do I slow the vehicle down?",
+        "a": "Use the left-side control to brake or reverse."
+      },
+      {
+        "q": "Why does my vehicle break?",
+        "a": "Poorly controlled momentum or an unstable landing can cause a failed attempt."
+      },
+      {
+        "q": "Can I retry a level?",
+        "a": "Use the restart option available inside the game player after a failed attempt."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "drift-boss",
+        "reason": "Try a timing-based driving challenge with simpler directional controls."
+      },
+      {
+        "slug": "drift-hunters",
+        "reason": "Explore a 3D drifting simulator."
+      },
+      {
+        "slug": "escape-road",
+        "reason": "Try an arcade driving game with a different objective."
+      }
+    ]
+  },
+  {
+    "slug": "drive-mad-3",
+    "name": "Drive Mad 3",
+    "category": "racing",
+    "status": "draft",
+    "embed_url": "",
+    "thumbnail": "assets/images/drive-mad-3.webp"
   }
 ]

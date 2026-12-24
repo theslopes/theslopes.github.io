@@ -1,5 +1,5 @@
-# Slope — v0.5
-Six published game pages, three category routes, original gameplay guides, related games, editorial cross-links, supplied branding support and GitHub Pages deployment.
+# Slope — v0.6
+Nine published game pages, three category routes, original gameplay guides, related games, editorial cross-links, supplied branding support and GitHub Pages deployment.
 
 ## Before you publish
 - Choose your public organization name. Example: slope-unblocked.
@@ -41,16 +41,21 @@ Official references:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
 ## Current content and SEO behavior
-The homepage and five game pages (Slope 2, Slope 3, Drift Boss, Run 3 and Tunnel Rush)
-are generated along with the all-games and category directories. Slope, Slope 2,
-Slope 3, Run 3 and Tunnel Rush belong to Running games; Drift Boss belongs to
-Racing games. The Arcade games category has no published games yet and remains
-noindex. Five other proposed games remain unpublished drafts.
-Every game page links directly to each of the other five via related cards and
-includes additional editorial links within its gameplay guide. Categories and
-the all-games directory provide additional crawlable internal links. New published
-pages, populated category pages and directories enter sitemap.xml; the about,
-privacy, empty arcade category and blog placeholder remain noindex.
+Nine published game pages are generated: Slope, Slope 2, Slope 3, Run 3 and
+Tunnel Rush in Running Games; Drift Boss, Drift Hunters, Escape Road and the
+Drive Mad Winter edition (listed as Drive Mad 2) in Racing Games. The Arcade
+Games category has no published games and remains noindex. Drive Mad 3 is
+reserved as a draft because the supplied Fancade URL was titled More Than
+This 3, an unrelated game. It will not generate a public page until the
+correct embed URL and verified gameplay details are provided. Five previously
+planned games are also still drafts.
+Every published game page links directly to the other eight games via related
+tiles, with same-category games first and additional editor-selected links.
+The related grid is capped at 12 other games for future expansion. Category
+pages and the all-games directory provide additional crawlable links. New
+published pages, populated category pages and directories enter sitemap.xml;
+about, privacy, empty arcade category, draft pages and the blog placeholder
+are not indexable.
 Use the final GitHub Pages site URL as the Search Console URL-prefix property
 and submit sitemap.xml. For a project-site URL /Slope/, robots.txt is within that
 path and is not a host-level robots file; the root organization site is preferred.
@@ -65,6 +70,10 @@ Place these exact lowercase filenames in assets/images/ (not in the generated di
 - drift-boss.webp
 - run-3.webp
 - tunnel-rush.webp
+- drift-hunters.webp
+- escape-road.webp
+- drive-mad-2.webp
+- drive-mad-3.webp (reserved; not displayed until the game is published)
 
 Use actual WebP and PNG files as appropriate; do not merely rename extensions.
 The site automatically uses the logo, favicon and corresponding game images when
