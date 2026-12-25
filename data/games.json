@@ -5,10 +5,10 @@
     "category": "running",
     "status": "published",
     "embed_url": "https://www.y8.com/embed/slope",
-    "seo_title": "Slope Unblocked – Play Slope Game Online",
-    "h1": "Slope Unblocked – Play Slope Game Online",
-    "description": "Play Slope online and steer a rolling ball along a fast 3D course. Learn the controls, avoid obstacles and try to beat your best run.",
-    "tagline": "An endless 3D reflex challenge.",
+    "seo_title": "Slope – Play Slope Unblocked Online",
+    "h1": "Slope Unblocked – Play the Slope Game Online",
+    "description": "Play Slope online for free. Steer a neon 3D ball downhill, dodge obstacles and beat your high score. Learn the controls, tips and fullscreen options.",
+    "tagline": "Steer the ball, stay on the neon track and beat your best run.",
     "controls": [
       {
         "keys": "← / →",
@@ -31,55 +31,91 @@
     ],
     "sections": [
       {
-        "heading": "About Slope",
+        "heading": "What is Slope?",
         "paragraphs": [
-          "Slope is a fast-paced 3D browser game in which you guide a rolling ball along a narrow course. The objective is to keep moving for as long as possible without falling off the track or colliding with obstacles.",
-          "Straightforward controls make the game quick to learn, but the increasing speed makes careful positioning more important with every run. Each attempt is a chance to improve your reactions and beat your previous score."
+          "Slope is a 3D endless running game where you steer a rolling ball down a neon-green track. The ball moves forward automatically, so your job is to guide it left or right, avoid obstacles and keep it from falling off the edges. As your run continues, the ball accelerates and the track becomes harder to navigate.",
+          "Play Slope in the browser game window above. The objective is simple: survive as long as possible and improve your high score. Each run presents a fresh challenge, so learning to read the track is more useful than memorizing a fixed route."
         ]
       },
       {
-        "heading": "How to play Slope",
+        "heading": "How to play Slope online",
         "paragraphs": [
-          "Select the game player and start a run. Use the left and right arrow keys to guide the ball, stay on the track and avoid barriers. Watch the path ahead rather than focusing only on the ball. If a run ends, start again in the game player."
-        ]
-      },
-      {
-        "heading": "Tips to improve your Slope score",
+          "Click inside the game player to focus it, then start a run using the game's menu. You do not need to control the ball's forward speed. Instead, steer around obstacles and line up with the next section of track."
+        ],
         "bullets": [
-          "Look ahead to spot gaps and obstacles early.",
-          "Make short steering adjustments instead of holding a direction for too long.",
-          "Leave room to move away from obstacles as the ball gains speed.",
-          "After a failed run, focus on the part of the track that caused the mistake."
+          "Press the left arrow key to move left and the right arrow key to move right.",
+          "Watch for narrow platforms, gaps and red obstacles as you travel downhill.",
+          "Keep the ball on the track. A collision or fall can end the run.",
+          "If the run ends, restart in the game player and try to improve your previous score."
         ]
       },
       {
-        "heading": "Playing Slope in your browser",
+        "heading": "Slope game tips for a higher score",
         "paragraphs": [
-          "Start playing in the game window above. Use the fullscreen control for a larger view, or the reload control if you need to restart the player. A keyboard-equipped device is recommended; mobile compatibility may vary.",
-          "If you searched for Slope unblocked, note that the game still depends on your device, internet connection and network rules. This website cannot guarantee access on restricted networks."
+          "At the beginning, use the slower pace to practice making small steering corrections. When the ball gains speed, a long key press can send it too far across a narrow platform. Release the key when the ball is aligned with your intended path.",
+          "Before entering a tight section, look farther down the track. A safe route through the next platform matters more than the exact position of the ball right now. On open platforms, the center is a useful starting position, but move early when an obstacle blocks that route."
+        ],
+        "bullets": [
+          "Look ahead to identify upcoming gaps and barriers.",
+          "Use brief, controlled key presses rather than abrupt direction changes.",
+          "Avoid unnecessary movements when the ball is already following a safe path.",
+          "After a failed run, identify whether you reacted too late or steered too far. Practice correcting that mistake on the next attempt."
+        ]
+      },
+      {
+        "heading": "Slope game controls and fullscreen",
+        "paragraphs": [
+          "The original Slope game is designed around left and right steering. A desktop or laptop with a keyboard is a practical choice. Select Fullscreen in the toolbar below our game player to enlarge the view; exit fullscreen using the browser's usual controls.",
+          "If pressing an arrow key scrolls the page instead of steering, click inside the player first. If the controls stop responding, return to the game window or use Reload. On phones and tablets, touchscreen support depends on the embedded game and browser."
+        ]
+      },
+      {
+        "heading": "Can you play Slope unblocked in a browser?",
+        "paragraphs": [
+          "Our Slope page provides a browser-based game player without requiring a separate download or a Slope website account. Use the player above whenever your device and network allow access. Availability can vary according to the game service, internet connection and network rules.",
+          "If Slope does not load, refresh the page or use Reload in the toolbar. Check that your browser supports the game and is up to date. If your network does not allow the game, follow its rules rather than attempting to bypass restrictions."
+        ]
+      },
+      {
+        "heading": "What makes Slope challenging?",
+        "paragraphs": [
+          "Slope rewards quick observation, accurate steering and timing. Unlike a game with a fixed finish line, the endless course encourages you to focus on one more safe platform at a time. Begin by trying to maintain control at lower speeds, then gradually improve your consistency as the pace increases.",
+          "Prefer a different kind of challenge? Our related games below include rolling-ball variants, tunnel runners, arcade reflex games and racing games. Each has its own controls and objectives."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "What is Slope?",
-        "a": "Slope is an endless 3D rolling-ball game that challenges you to stay on a track while avoiding obstacles."
+        "q": "What is the objective of Slope?",
+        "a": "Keep the rolling ball on the downhill course, avoid obstacles and survive as long as possible to improve your score."
       },
       {
-        "q": "How do I control the ball in Slope?",
-        "a": "Use the left and right arrow keys to steer the ball on a keyboard-equipped device."
+        "q": "How do you control Slope?",
+        "a": "Use the left and right arrow keys on a keyboard to steer. The ball moves forward automatically."
       },
       {
-        "q": "Is Slope available to play for free?",
-        "a": "This website does not charge you to access the game player. Access may vary depending on your device and connection."
+        "q": "Is Slope free to play online?",
+        "a": "Our website does not charge you to use the game player. Access depends on your device, network and the availability of the embedded game."
       },
       {
-        "q": "Why is my game not loading?",
-        "a": "Check your internet connection, then use Reload in the game toolbar. If the game still does not load, refresh this page or try again later. Network restrictions may also affect availability."
+        "q": "Does Slope get faster?",
+        "a": "Yes. The ball accelerates as you progress, giving you less time to react to narrow tracks and obstacles."
       },
       {
-        "q": "Can I play Slope on a phone?",
-        "a": "The page adjusts to a phone screen, but keyboard or touch control availability may vary by device."
+        "q": "How can I improve my Slope high score?",
+        "a": "Look ahead, make small steering corrections and plan your route around obstacles before reaching them. Practice keeping control as the speed increases."
+      },
+      {
+        "q": "Can I play Slope on a Chromebook or phone?",
+        "a": "The page runs in a compatible browser. A keyboard-equipped Chromebook or computer is recommended. Touch controls and game compatibility on mobile devices may vary."
+      },
+      {
+        "q": "How do I play Slope in fullscreen?",
+        "a": "Select Fullscreen in the toolbar below the game window. If the browser permits fullscreen, the player will expand."
+      },
+      {
+        "q": "Why is Slope not loading?",
+        "a": "Check your connection, reload the player and try refreshing the page. Browser compatibility, service availability and network restrictions can affect loading."
       }
     ],
     "native_width": 960,
@@ -88,23 +124,27 @@
     "related_editorial": [
       {
         "slug": "slope-2",
-        "reason": "Keep the rolling-ball challenge going on a different track."
+        "reason": "Try another rolling-ball course if you enjoy the balance of speed and precision in Slope."
       },
       {
         "slug": "slope-3",
-        "reason": "Practice controlling speed and positioning over narrow slopes."
+        "reason": "Explore a different Slope-style challenge and practice quick steering."
       },
       {
         "slug": "run-3",
-        "reason": "Switch from rolling to jumping through space tunnels."
+        "reason": "Switch to platforming through space tunnels and practice timing jumps."
+      },
+      {
+        "slug": "tunnel-rush",
+        "reason": "Test your reactions while avoiding obstacles in a fast tunnel run."
       },
       {
         "slug": "subway-surfers",
-        "reason": "Switch to lane-based running and obstacle avoidance."
+        "reason": "Try a lane-based endless runner with obstacle avoidance."
       },
       {
         "slug": "speed-stars",
-        "reason": "Try a timing-focused sprint game."
+        "reason": "Try a sprint game focused on rhythm and timing."
       }
     ]
   },
@@ -1611,5 +1651,45 @@
         "reason": "Switch to a different vehicle-balancing challenge with winter-themed tracks."
       }
     ]
+  },
+  {
+    "slug": "slope-multiplayer",
+    "name": "Slope Multiplayer",
+    "category": "running",
+    "status": "draft",
+    "embed_url": "",
+    "thumbnail": "assets/images/slope-multiplayer.webp"
+  },
+  {
+    "slug": "slope-tunnel",
+    "name": "Slope Tunnel",
+    "category": "running",
+    "status": "draft",
+    "embed_url": "",
+    "thumbnail": "assets/images/slope-tunnel.webp"
+  },
+  {
+    "slug": "slope-ball",
+    "name": "Slope Ball",
+    "category": "running",
+    "status": "draft",
+    "embed_url": "",
+    "thumbnail": "assets/images/slope-ball.webp"
+  },
+  {
+    "slug": "slope-run",
+    "name": "Slope Run",
+    "category": "running",
+    "status": "draft",
+    "embed_url": "",
+    "thumbnail": "assets/images/slope-run.webp"
+  },
+  {
+    "slug": "electron-dash",
+    "name": "Electron Dash",
+    "category": "running",
+    "status": "draft",
+    "embed_url": "",
+    "thumbnail": "assets/images/electron-dash.webp"
   }
 ]
