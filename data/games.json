@@ -145,6 +145,30 @@
       {
         "slug": "speed-stars",
         "reason": "Try a sprint game focused on rhythm and timing."
+      },
+      {
+        "slug": "slope-tunnel",
+        "reason": "Roll through curved tunnel platforms instead of open slopes."
+      },
+      {
+        "slug": "slope-2-player",
+        "reason": "Challenge a friend in shared-screen downhill play."
+      },
+      {
+        "slug": "slope-rider",
+        "reason": "Try a snow-covered sledding course with jumps."
+      },
+      {
+        "slug": "slope-run",
+        "reason": "Explore space tunnels using steering and jumps."
+      },
+      {
+        "slug": "slope-emoji-2",
+        "reason": "Collect likes and unlock emoji characters during runs."
+      },
+      {
+        "slug": "slope-ball",
+        "reason": "Try a click-controlled platform descent with a finish line."
       }
     ]
   },
@@ -250,6 +274,14 @@
       {
         "slug": "tunnel-rush",
         "reason": "Test your reactions in a tunnel instead of on a track."
+      },
+      {
+        "slug": "slope-2-player",
+        "reason": "Try a separate local two-player ball challenge."
+      },
+      {
+        "slug": "slope-emoji-2",
+        "reason": "Collect likes while practicing fast steering."
       }
     ]
   },
@@ -351,6 +383,14 @@
       {
         "slug": "run-3",
         "reason": "Switch to a running game that adds jumping and tunnel navigation."
+      },
+      {
+        "slug": "slope-tunnel",
+        "reason": "Try keeping the ball on connected tunnel surfaces."
+      },
+      {
+        "slug": "slope-emoji-2",
+        "reason": "Practice steering in a runner with character unlocks."
       }
     ]
   },
@@ -464,6 +504,14 @@
       {
         "slug": "speed-stars",
         "reason": "Practice rhythm and sprint timing on a track."
+      },
+      {
+        "slug": "slope-run",
+        "reason": "Try a ball-based space tunnel runner with jumps."
+      },
+      {
+        "slug": "slope-rider",
+        "reason": "Practice timed jumps in a snowy setting."
       }
     ]
   },
@@ -569,6 +617,14 @@
       {
         "slug": "drift-boss",
         "reason": "Try a directional timing challenge with a car."
+      },
+      {
+        "slug": "slope-tunnel",
+        "reason": "Try a rolling ball on curved platforms."
+      },
+      {
+        "slug": "slope-run",
+        "reason": "Navigate another tunnel course with jumping and levels."
       }
     ]
   },
@@ -1661,35 +1717,725 @@
     "thumbnail": "assets/images/slope-multiplayer.webp"
   },
   {
-    "slug": "slope-tunnel",
-    "name": "Slope Tunnel",
-    "category": "running",
-    "status": "draft",
-    "embed_url": "",
-    "thumbnail": "assets/images/slope-tunnel.webp"
-  },
-  {
-    "slug": "slope-ball",
-    "name": "Slope Ball",
-    "category": "running",
-    "status": "draft",
-    "embed_url": "",
-    "thumbnail": "assets/images/slope-ball.webp"
-  },
-  {
-    "slug": "slope-run",
-    "name": "Slope Run",
-    "category": "running",
-    "status": "draft",
-    "embed_url": "",
-    "thumbnail": "assets/images/slope-run.webp"
-  },
-  {
     "slug": "electron-dash",
     "name": "Electron Dash",
     "category": "running",
     "status": "draft",
     "embed_url": "",
     "thumbnail": "assets/images/electron-dash.webp"
+  },
+  {
+    "slug": "slope-tunnel",
+    "name": "Slope Tunnel",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://arcadino.com/game/slope-tunnel/embed/",
+    "seo_title": "Slope Tunnel Unblocked – Play the 3D Ball Game",
+    "h1": "Slope Tunnel Unblocked – Play the 3D Ball Game",
+    "description": "Play Slope Tunnel online. Steer through curved 3D tunnels, dodge missing platforms and collect orbs. Master the controls and improve your run.",
+    "tagline": "Follow the twisting tunnel and keep your ball on the safe platforms.",
+    "thumbnail": "assets/images/slope-tunnel.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Steer left or right."
+      },
+      {
+        "keys": "A / D",
+        "action": "Alternate steering keys."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "3D endless runner"
+      },
+      {
+        "label": "Goal",
+        "value": "Survive and collect orbs"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope Tunnel?",
+        "paragraphs": [
+          "Slope Tunnel takes the rolling-ball challenge into a curved passage, where the usable surface can move around you. The ball advances on its own. Instead of following a single open road, you have to track the connected green platforms and guide the ball away from the empty sections.",
+          "The increasing pace gives you less time to interpret the next patch of safe ground. Each run is a test of anticipation, not just quick reactions."
+        ]
+      },
+      {
+        "heading": "How to play Slope Tunnel",
+        "paragraphs": [
+          "Start a run in the player. Steer with the left and right arrows or A and D. Watch the next section of tunnel and move into a position that connects to it. There is no separate jump control in this version, so your steering decisions must keep the ball over solid surfaces.",
+          "When the path climbs around the tunnel wall, follow the available platform rather than assuming the bottom of the screen is always safe."
+        ]
+      },
+      {
+        "heading": "Orbs and high-score strategy",
+        "paragraphs": [
+          "Orbs add to your score. Choose a route that picks them up when it also keeps you on safe ground. A collectible on a dangerous edge is rarely worth sacrificing a run."
+        ],
+        "bullets": [
+          "Identify the next connected platform before making turns.",
+          "Stay clear of holes that extend across your current line.",
+          "Make smooth corrections as the tunnel rotates.",
+          "Prioritize survival when the course becomes faster."
+        ]
+      },
+      {
+        "heading": "Slope Tunnel compared with Slope",
+        "paragraphs": [
+          "The original Slope uses open downhill tracks, whereas Slope Tunnel demands that you follow the available surface around an enclosed passage. Both reward controlled steering. If you want to practice jumping through gaps instead, try a tunnel platformer such as Slope Run."
+        ]
+      },
+      {
+        "heading": "Play Slope Tunnel in your browser",
+        "paragraphs": [
+          "Use the game above and click inside it if steering does not respond. The fullscreen button may give you a clearer view of the curved path. Actual game loading and touch compatibility depend on your device and the embedded player."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does Slope Tunnel have a finish line?",
+        "a": "It is an endless score challenge. Keep the ball on the platforms for as long as you can."
+      },
+      {
+        "q": "Can you jump in Slope Tunnel?",
+        "a": "No. The described version uses side-to-side steering rather than jumping."
+      },
+      {
+        "q": "What do the orbs do?",
+        "a": "Collecting them contributes to your score. Stay on safe surfaces while collecting them."
+      },
+      {
+        "q": "How is Slope Tunnel different from Slope Run?",
+        "a": "Slope Tunnel focuses on steering over connected tunnel surfaces. Slope Run also uses a jump control and level progression."
+      },
+      {
+        "q": "Can I play on mobile?",
+        "a": "The page adapts to smaller screens. The embedded game may offer touch controls, depending on the device."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Practice the original open-track rolling-ball challenge."
+      },
+      {
+        "slug": "slope-run",
+        "reason": "Try another tunnel game with a dedicated jump control."
+      },
+      {
+        "slug": "tunnel-rush",
+        "reason": "Practice changing lanes through a fast tunnel."
+      },
+      {
+        "slug": "slope-2-player",
+        "reason": "Compete with a friend on a shared downhill run."
+      },
+      {
+        "slug": "slope-ball",
+        "reason": "Switch to a finish-line platform challenge."
+      }
+    ]
+  },
+  {
+    "slug": "slope-2-player",
+    "name": "Slope 2 Player",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://arcadino.com/game/slope-2-player/embed/",
+    "seo_title": "Slope 2 Player Unblocked – Play Two-Player Slope",
+    "h1": "Slope 2 Player Unblocked – Play Two-Player Slope",
+    "description": "Play Slope 2 Player online with a friend. Race rolling balls on the same screen, stay on the track, and learn the local multiplayer steering controls.",
+    "tagline": "Share the screen with a friend and see who can survive the longest.",
+    "thumbnail": "assets/images/slope-2-player.webp",
+    "controls": [
+      {
+        "keys": "P1: A / D",
+        "action": "Steer the first ball using the WASD-side controls."
+      },
+      {
+        "keys": "P2: ← / →",
+        "action": "Steer the second ball; confirm the layout in the game menu."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Ball runner"
+      },
+      {
+        "label": "Modes",
+        "value": "One or two players"
+      },
+      {
+        "label": "Multiplayer",
+        "value": "Local shared screen"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope 2 Player?",
+        "paragraphs": [
+          "Slope 2 Player turns the familiar downhill ball challenge into a shared-screen competition. Choose the single-player option to practice, or select two-player mode to compare your reactions with a second person using the same keyboard.",
+          "The balls roll forward automatically. The contest is about maintaining control through changing platforms and obstacles while the pace increases. You do not need to manage a separate acceleration control."
+        ]
+      },
+      {
+        "heading": "How to play Slope 2 Player",
+        "paragraphs": [
+          "Choose the number of players before starting. In the two-person mode, sit so each player can reach their own controls. The first player uses the WASD side of the keyboard for steering, and the second uses the arrow side in the documented edition. Check the menu if the actual player lists different keys.",
+          "Keep your attention on your own ball and the next safe area. Steering to follow the opponent rather than the track can cause an avoidable crash."
+        ]
+      },
+      {
+        "heading": "Tips for winning a local race",
+        "paragraphs": [
+          "Before competing, each player can practice gentle steering on an ordinary run. In a race, follow a conservative line at first and refine it when the route grows more demanding."
+        ],
+        "bullets": [
+          "Agree on controls before pressing Start.",
+          "Use short inputs instead of holding a direction through a narrow section.",
+          "Look ahead to the next platform instead of checking the rival's ball.",
+          "Keep a series of friendly rematches to compare consistency."
+        ]
+      },
+      {
+        "heading": "Slope 2 Player vs Slope 2",
+        "paragraphs": [
+          "These are separate entries in our game library. Slope 2 is a rolling-ball challenge to play on your own, while Slope 2 Player provides a local shared-screen option. Choose the original Slope game if you want to practice solo before competing."
+        ]
+      },
+      {
+        "heading": "Play in your browser",
+        "paragraphs": [
+          "A keyboard with enough space for both players is recommended. Click the game window to focus it and consult its control information. Browser performance and supported input devices may vary."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can two people play on one computer?",
+        "a": "Yes. Select two-player mode and use the separate keys shown in the game."
+      },
+      {
+        "q": "Does Slope 2 Player support one player?",
+        "a": "The documented edition offers a one-player option as well."
+      },
+      {
+        "q": "Is it the same as Slope 2?",
+        "a": "No. This entry focuses on a shared-screen two-player mode."
+      },
+      {
+        "q": "Is this online matchmaking?",
+        "a": "The described multiplayer mode uses a local shared screen, not a guaranteed online matchmaking service."
+      },
+      {
+        "q": "What if the second player's keys do not work?",
+        "a": "Click inside the game and check the key layout on the start screen. Some versions use a different keyboard layout."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Develop the basic steering skills before a race."
+      },
+      {
+        "slug": "slope-2",
+        "reason": "Try a solo downhill ball course."
+      },
+      {
+        "slug": "slope-3",
+        "reason": "Challenge your reactions on another course."
+      },
+      {
+        "slug": "slope-tunnel",
+        "reason": "Test side-to-side control through curved tunnels."
+      },
+      {
+        "slug": "slope-emoji-2",
+        "reason": "Try a different score-chasing rolling game."
+      }
+    ]
+  },
+  {
+    "slug": "slope-rider",
+    "name": "Slope Rider",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/slope-rider",
+    "seo_title": "Slope Rider Unblocked – Play the Snow Sled Game",
+    "h1": "Slope Rider Unblocked – Play the Snow Sled Game",
+    "description": "Play Slope Rider online. Steer a sled downhill, jump over winter hazards and collect gifts to unlock sleds. Discover controls and survival tips.",
+    "tagline": "Steer your sled through winter obstacles and chase a longer run.",
+    "thumbnail": "assets/images/slope-rider.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Steer the sled left or right."
+      },
+      {
+        "keys": "↑",
+        "action": "Jump."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Endless sledding runner"
+      },
+      {
+        "label": "Goal",
+        "value": "Survive the downhill course"
+      },
+      {
+        "label": "Collectibles",
+        "value": "Gift boxes"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope Rider?",
+        "paragraphs": [
+          "Slope Rider replaces the rolling ball with a sled on a snowy mountain. The sled travels downhill automatically while you select a route through obstacles such as trees, rocks and snowballs. The challenge is maintaining a clear path as the landscape changes.",
+          "Gift boxes give the run a second objective: collect them to unlock more sleds. Staying alive is still the first priority, particularly when a pickup would force you into a hazard."
+        ]
+      },
+      {
+        "heading": "How to play Slope Rider",
+        "paragraphs": [
+          "Start the ride and use the left and right arrows to steer around obstacles. Press the up arrow when you need to jump. Inspect the approaching slope and plan both where you will take off and where the sled can safely land.",
+          "A collision can end the run, so resist the urge to steer suddenly toward a collectible. When several hazards occupy the course, identify the open route early."
+        ]
+      },
+      {
+        "heading": "How to collect gifts and improve your score",
+        "paragraphs": [
+          "Collect gift boxes that already lie along a manageable route. Spending too much time weaving through obstacles to reach every gift is counterproductive if the ride ends soon afterward."
+        ],
+        "bullets": [
+          "Look several obstacles ahead.",
+          "Time jumps before reaching a barrier rather than after contact.",
+          "Save your steering for a genuine change in the safest route.",
+          "Practice clean landings before taking more ambitious paths."
+        ]
+      },
+      {
+        "heading": "Slope Rider compared with ball-running games",
+        "paragraphs": [
+          "Slope Rider shares the automatic forward movement and quick decision-making found in Slope. Its winter terrain and jump mechanic make positioning different from the original ball game. Slope Run offers another way to practice jumps in an entirely different environment."
+        ]
+      },
+      {
+        "heading": "Play Slope Rider online",
+        "paragraphs": [
+          "Use the embedded game on this page, with a keyboard recommended for the documented controls. Try fullscreen if you need a wider view of the snowy course. Device and network availability can vary."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the goal of Slope Rider?",
+        "a": "Travel as far downhill as possible without crashing."
+      },
+      {
+        "q": "How do I jump?",
+        "a": "Press the up arrow."
+      },
+      {
+        "q": "What are the gifts for?",
+        "a": "Gift boxes can help unlock new sleds and styles."
+      },
+      {
+        "q": "Does Slope Rider have fixed levels?",
+        "a": "The documented game is an endless survival ride."
+      },
+      {
+        "q": "Is Slope Rider the same game as Slope?",
+        "a": "No. Slope Rider is a snowy sledding game with jumping, while Slope uses a rolling ball."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Try the classic downhill ball challenge."
+      },
+      {
+        "slug": "slope-run",
+        "reason": "Practice choosing safe takeoff points and landing areas."
+      },
+      {
+        "slug": "slope-tunnel",
+        "reason": "Switch from snowy terrain to curved tunnel platforms."
+      },
+      {
+        "slug": "slope-emoji-2",
+        "reason": "Explore another runner with unlockable appearances."
+      },
+      {
+        "slug": "run-3",
+        "reason": "Practice jumps and route selection in space tunnels."
+      }
+    ]
+  },
+  {
+    "slug": "slope-run",
+    "name": "Slope Run",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/slope-run",
+    "seo_title": "Slope Run Unblocked – Play the Space Ball Runner",
+    "h1": "Slope Run Unblocked – Play the Space Ball Runner",
+    "description": "Play Slope Run online. Guide a ball through space tunnels, jump across gaps and try Infinite Mode. Learn the controls and plan safe landings.",
+    "tagline": "Explore space tunnels, jump gaps and discover new routes.",
+    "thumbnail": "assets/images/slope-run.webp",
+    "controls": [
+      {
+        "keys": "← / → or A / D",
+        "action": "Move left or right."
+      },
+      {
+        "keys": "↑ / W / Space",
+        "action": "Jump across gaps."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "3D tunnel platform runner"
+      },
+      {
+        "label": "Modes",
+        "value": "Levels and Infinite Mode"
+      },
+      {
+        "label": "Setting",
+        "value": "Space tunnels"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope Run?",
+        "paragraphs": [
+          "Slope Run combines automatic forward motion with platform jumping inside space tunnels. Your ball moves through a route with gaps and unstable sections. The adventure follows a journey across planets, and the levels grow more demanding as you progress.",
+          "Unlike the original Slope, this game gives you a jump control. Steering alone is not always enough; you need to find a safe place to land before moving across a missing section."
+        ]
+      },
+      {
+        "heading": "How to play Slope Run",
+        "paragraphs": [
+          "Use A and D or the left and right arrows to move across the tunnel. Jump using W, the up arrow or the spacebar. Look for a connected route and use jumps to bridge missing tiles when necessary.",
+          "Pay particular attention to yellow platforms, which can disappear after a delay. Plan how to leave one safely before relying on it as a long-term route."
+        ]
+      },
+      {
+        "heading": "Levels and Infinite Mode",
+        "paragraphs": [
+          "The level-based journey gives you a sequence of challenges. Infinite Mode is an alternative for players who prefer to see how far they can travel without ending the run.",
+          "Use the levels to build confidence with jumps and tunnel navigation. Then try the endless mode when you are ready to focus on improving your distance."
+        ]
+      },
+      {
+        "heading": "Tips for surviving the tunnel",
+        "bullets": [
+          "Check the next landing position before pressing jump.",
+          "Move sideways toward a safe surface early.",
+          "Do not wait on temporary yellow tiles.",
+          "If a gap is difficult, concentrate on the next safe segment rather than attempting unnecessary maneuvers."
+        ]
+      },
+      {
+        "heading": "Slope Run vs Run 3 and Slope Tunnel",
+        "paragraphs": [
+          "All three games involve fast decisions around missing platforms, but their characters and controls differ. Slope Run uses a ball with jumping. Slope Tunnel is mainly a steering challenge, and Run 3 features a running character navigating space passages."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are Slope Run's jump keys?",
+        "a": "Press W, the up arrow or the spacebar."
+      },
+      {
+        "q": "What are the yellow platforms?",
+        "a": "They are temporary platforms that can disappear after a delay."
+      },
+      {
+        "q": "Can I play an endless run?",
+        "a": "Yes. Choose Infinite Mode if you prefer a record-based continuous challenge."
+      },
+      {
+        "q": "Is Slope Run the same as Run 3?",
+        "a": "No. Both involve space tunnels, but Slope Run uses a rolling ball with its own movement and levels."
+      },
+      {
+        "q": "Does it support mobile controls?",
+        "a": "The documented version includes touch controls, although actual support depends on device and embed behavior."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope-tunnel",
+        "reason": "Try a tunnel course where steering rather than jumping is the main challenge."
+      },
+      {
+        "slug": "run-3",
+        "reason": "Explore another space platform runner."
+      },
+      {
+        "slug": "slope",
+        "reason": "Practice precision steering on open tracks."
+      },
+      {
+        "slug": "slope-rider",
+        "reason": "Try another endless game with jumps."
+      },
+      {
+        "slug": "tunnel-rush",
+        "reason": "Test rapid route recognition in a colorful tunnel."
+      }
+    ]
+  },
+  {
+    "slug": "slope-emoji-2",
+    "name": "Slope Emoji 2",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/slope-emoji-2",
+    "seo_title": "Slope Emoji 2 Unblocked – Play the Emoji Ball Game",
+    "h1": "Slope Emoji 2 Unblocked – Play the Emoji Ball Game",
+    "description": "Play Slope Emoji 2 online. Steer emoji balls through obstacles, collect likes and unlock new emoji characters as you chase a longer run.",
+    "tagline": "Roll faster, collect likes and unlock more emoji characters.",
+    "thumbnail": "assets/images/slope-emoji-2.webp",
+    "controls": [
+      {
+        "keys": "← / →",
+        "action": "Steer the emoji ball left or right."
+      },
+      {
+        "keys": "A / D",
+        "action": "Alternative steering keys."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Endless rolling runner"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      },
+      {
+        "label": "Collectibles",
+        "value": "Likes for unlocks"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope Emoji 2?",
+        "paragraphs": [
+          "Slope Emoji 2 puts expressive emoji balls at the center of an endless rolling challenge. The ball travels automatically and picks up speed as the run continues. Guide it through the changing obstacles and traps while trying to keep a reliable route.",
+          "The game also rewards collecting likes, which can be used to unlock different emoji appearances. You can work toward new characters while practicing the steering needed for longer runs."
+        ]
+      },
+      {
+        "heading": "How to play Slope Emoji 2",
+        "paragraphs": [
+          "Start the game and steer using the left and right arrow keys or A and D. Watch the part of the course ahead so you can change direction before a trap reaches you. If a like appears away from a safe route, decide whether it is worth moving toward.",
+          "Because speed increases, the easiest time to practice controlled steering is near the beginning of a run."
+        ]
+      },
+      {
+        "heading": "How to collect more likes",
+        "paragraphs": [
+          "Build a route through groups of likes whenever the nearby track is clear. Repeated safe pickups can contribute to your unlock progress without forcing you into a dangerous line."
+        ],
+        "bullets": [
+          "Stay focused on the path rather than the emoji's expression.",
+          "Move gradually toward safe collectibles.",
+          "Let risky likes go if collecting them would cause a crash.",
+          "Use early runs to learn the timing of the obstacles."
+        ]
+      },
+      {
+        "heading": "How it differs from other Slope games",
+        "paragraphs": [
+          "The steering concept resembles the classic Slope challenge, but the emoji character system adds a collection goal. If you prefer a clean survival score, try the original Slope. If you want a snow-themed runner with its own unlocks, Slope Rider is a different option."
+        ]
+      },
+      {
+        "heading": "Playing online",
+        "paragraphs": [
+          "Click inside the player to focus the keyboard. If the game does not load, use the page's reload control or refresh the browser. A keyboard is recommended for the documented steering controls."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I control the emoji ball?",
+        "a": "Use A and D or the left and right arrow keys."
+      },
+      {
+        "q": "What are likes used for?",
+        "a": "Collect likes to unlock different emoji characters."
+      },
+      {
+        "q": "Is it an endless game?",
+        "a": "Yes. The challenge becomes faster as the run continues."
+      },
+      {
+        "q": "Do the emoji characters change the controls?",
+        "a": "The documented control scheme is the same left-and-right steering layout."
+      },
+      {
+        "q": "Is this a different game from Slope?",
+        "a": "Yes. It combines a rolling-runner challenge with emoji character unlocks."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Return to the original rolling-ball course."
+      },
+      {
+        "slug": "slope-rider",
+        "reason": "Try a winter runner that also has collectible unlocks."
+      },
+      {
+        "slug": "slope-2-player",
+        "reason": "Switch to a local competitive version."
+      },
+      {
+        "slug": "slope-ball",
+        "reason": "Try a finish-line ball challenge instead of endless rolling."
+      },
+      {
+        "slug": "slope-3",
+        "reason": "Explore a different fast-paced steering course."
+      }
+    ]
+  },
+  {
+    "slug": "slope-ball",
+    "name": "Slope Ball",
+    "category": "running",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/slope-ball",
+    "seo_title": "Slope Ball Unblocked – Play the Platform Ball Game",
+    "h1": "Slope Ball Unblocked – Play the Platform Ball Game",
+    "description": "Play Slope Ball online. Guide a ball down platforms toward the finish line, avoid obstacles and learn the click-based controls for this edition.",
+    "tagline": "Keep the ball aligned with the platforms and reach the finish.",
+    "thumbnail": "assets/images/slope-ball.webp",
+    "controls": [
+      {
+        "keys": "Left click",
+        "action": "Use the mouse button as instructed in the game."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Ball platform challenge"
+      },
+      {
+        "label": "Goal",
+        "value": "Reach the finish line"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Slope Ball?",
+        "paragraphs": [
+          "In this version of Slope Ball, your goal is to guide a ball down a sequence of platforms and reach the finish line. Obstacles on the route make alignment important, so carefully choosing the ball's path is more useful than rushing through every section.",
+          "This edition differs from the endless neon-track games. It offers a defined destination, with a click-based control scheme rather than the familiar arrow-key steering used by the original Slope."
+        ]
+      },
+      {
+        "heading": "How to play Slope Ball",
+        "paragraphs": [
+          "Open the player and check the game's on-screen instructions before starting. The documented input for this edition is the left mouse button. Use the timing indicated in the player to keep the ball positioned over the platforms as it descends.",
+          "Watch the locations of obstacles and the usable spaces around them. Aim for the middle of a clear platform whenever possible, then adjust when an obstacle makes that route unsuitable."
+        ]
+      },
+      {
+        "heading": "Tips for reaching the finish",
+        "paragraphs": [
+          "Treat each descent as a series of small decisions. Concentrate on getting safely onto the next usable platform before thinking about the final destination."
+        ],
+        "bullets": [
+          "Observe the pattern ahead before making an input.",
+          "Keep as much room as possible between the ball and a platform edge.",
+          "Avoid unnecessary corrections when the ball is already aligned.",
+          "Practice the click timing at the start of a run to learn how this particular version responds."
+        ]
+      },
+      {
+        "heading": "Slope Ball vs Slope",
+        "paragraphs": [
+          "Both games require control of a ball, but their objectives and inputs are different. Classic Slope tests endless downhill steering with a keyboard. This Slope Ball game involves descending platforms to finish a course using mouse input."
+        ]
+      },
+      {
+        "heading": "Play in your browser",
+        "paragraphs": [
+          "The embedded player lets you start the game without installing separate software. Use a mouse or trackpad for the documented click control. If input or loading fails, focus the game window and use Reload."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the objective of Slope Ball?",
+        "a": "Guide the ball downward across platforms while avoiding obstacles and reach the finish."
+      },
+      {
+        "q": "How do you control this Slope Ball game?",
+        "a": "The documented control is left click. Follow the instructions in the game window for precise timing."
+      },
+      {
+        "q": "Is it an endless runner?",
+        "a": "This particular edition has a finish-line objective."
+      },
+      {
+        "q": "Do I need the arrow keys?",
+        "a": "The source for this edition specifies a left mouse click instead of arrow-key steering."
+      },
+      {
+        "q": "Is Slope Ball the same as the original Slope?",
+        "a": "No. The games have different objectives and control schemes."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "slope",
+        "reason": "Try the endless keyboard-controlled ball runner."
+      },
+      {
+        "slug": "slope-tunnel",
+        "reason": "Explore a ball game set inside a curved passage."
+      },
+      {
+        "slug": "slope-run",
+        "reason": "Practice platform navigation using jumps."
+      },
+      {
+        "slug": "slope-emoji-2",
+        "reason": "Try a different endless ball game with unlocks."
+      },
+      {
+        "slug": "slope-rider",
+        "reason": "Switch to a winter-themed downhill runner."
+      }
+    ]
   }
 ]
