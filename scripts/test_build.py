@@ -14,6 +14,9 @@ class RenderedPage(HTMLParser):
         self.category_nav=[]
         self.header_links=[]
         self.related_links=[]
+        self.visual_links=[]
+        self.visual_grid=False
+        self.category_layout=False
         self.header_logos=0
         self.events=[]
         self.in_header=False
@@ -23,6 +26,8 @@ class RenderedPage(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); classes=a.get("class","").split()
         if tag=="header": self.in_header=True
+        if tag=="main" and "category-page" in classes: self.category_layout=True
+        if tag=="div" and "game-grid--visual" in classes: self.visual_grid=True
         if tag=="article": self.in_article=True
         if tag=="section" and "related-section" in classes:
             self.in_related=True; self.events.append("related")
@@ -34,6 +39,7 @@ class RenderedPage(HTMLParser):
             if self.in_related: self.related_images.append(src)
         if tag=="a":
             href=a.get("href","")
+            if "game-card--visual" in classes: self.visual_links.append(href)
             if self.in_header:
                 self.header_links.append(href)
                 if "nav-category" in classes: self.category_nav.append(href)
@@ -67,10 +73,14 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
             relative=f.relative_to(out).as_posix()
             is_category=relative.startswith("categories/") and relative.count("/")>=2
             actual=set(page.images)&thumbnails
-            if is_category:
-                slug=relative.split("/")[1]
-                expected={prefix+g["thumbnail"] for g in published if g["category"]==slug and g.get("thumbnail") and (out/g["thumbnail"]).is_file()}
-                assert actual==expected, "Missing or incorrect category thumbnails"
+            is_all_games=relative=="games/index.html"
+            if is_category or is_all_games:
+                rows=published if is_all_games else [g for g in published if g["category"]==relative.split("/")[1]]
+                expected={prefix+g["thumbnail"] for g in rows if g.get("thumbnail") and (out/g["thumbnail"]).is_file()}
+                assert actual==expected, "Missing or incorrect visual listing thumbnails"
+                if rows:
+                    assert page.category_layout and page.visual_grid, "Listing must use the shared category-page visual grid"
+                    assert page.visual_links==[prefix+route(g) for g in rows], "Visual listing should show each game exactly once in catalog order"
             elif relative in page_games:
                 current=page_games[relative]
                 assert not (set(page.article_images)&thumbnails), "Featured images should not appear inside the article"
@@ -81,7 +91,7 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
                 expected={prefix+g["thumbnail"] for g in related if g.get("thumbnail") and (out/g["thumbnail"]).is_file()}
                 assert actual==expected, "Related artwork incorrect"
             else:
-                assert not actual, "Game artwork should not appear outside category pages and Related Games"
+                assert not actual, "Game artwork should not appear outside visual game listings and Related Games"
         for path in ("about/","privacy/","dmca/"):
             assert (out/path/"index.html").is_file(), "Policy route missing"
             assert (url+path) in (out/"sitemap.xml").read_text(), "Policy missing from sitemap"
@@ -101,4 +111,4 @@ for url in ("https://example.github.io/","https://example.github.io/Slope/"):
             assert target.exists() == (g["status"]=="published"), "Draft exclusion / published page failed: "+g["slug"]
         for c in site["categories"]:
             assert (out/"categories"/c["slug"]/"index.html").exists()
-print("PASS: both GitHub Pages URL types, category links, single header logo, category card artwork, related tiles after content, article images excluded, policy links, sitemap and verification support.")
+print("PASS: both GitHub Pages URL types, category links, single header logo, All Games and category card artwork, related tiles after content, article images excluded, policy links, sitemap and verification support.")

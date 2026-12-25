@@ -189,7 +189,7 @@ def build(out: Path, base_url: str | None = None):
         body=template("game.html",name=esc(g["name"]),embed=esc(g["embed_url"]),player_style=player_style,native_width=native_width,native_height=native_height,frame_width=native_width or 960,frame_height=native_height or 540,slug=esc(g["slug"]),category=esc(category[g["category"]]["name"]),h1=esc(g["h1"]),tagline=esc(g["tagline"]),related=related,sections=sections,faqs=faq,controls=controls,facts=facts,category_links=links,editorial=editorial)
         schema={"@context":"https://schema.org","@type":"WebPage","name":g["h1"],"description":g["description"],"url":url+game_path(g),"inLanguage":site["language"],"mainEntity":{"@type":"VideoGame","name":g["name"],"genre":category[g["category"]]["name"]}}
         write_page(game_path(g),g["seo_title"],g["description"],body,main_class="game-main",schema=schema,image=g.get("thumbnail"))
-    write_page("games/","All browser games | "+site["name"],"Browse our playable browser games.",listing("All games","Choose a game to play in your browser.",cards(published)),index=len(published)>1)
+    write_page("games/","All browser games | "+site["name"],"Browse our playable browser games.",listing("All games","Choose a game to play in your browser.",cards(published,show_image=True)),index=len(published)>1,main_class="listing-main category-page")
     write_page("categories/","Game categories | "+site["name"],"Browse running, arcade and racing games.",listing("Game categories","Find games by category.",cat_cards()),index=len(published)>1)
     for c in cats:
         rows=[g for g in published if g["category"]==c["slug"]]
