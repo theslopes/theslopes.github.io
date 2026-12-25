@@ -771,6 +771,10 @@
       {
         "slug": "moto-x3m",
         "reason": "Try stunt-bike balancing and time-based courses."
+      },
+      {
+        "slug": "escape-road-city",
+        "reason": "Try a city-themed arcade driving challenge."
       }
     ]
   },
@@ -1010,6 +1014,14 @@
       {
         "slug": "drive-mad-2",
         "reason": "Test precise speed control on obstacle-filled tracks."
+      },
+      {
+        "slug": "escape-road-2",
+        "reason": "Switch from drift scoring to a fictional arcade driving run."
+      },
+      {
+        "slug": "escape-road-3",
+        "reason": "Explore a different progression-focused driving game."
       }
     ]
   },
@@ -1127,6 +1139,22 @@
       {
         "slug": "drive-mad-2",
         "reason": "Explore a different style of driving challenge with obstacle courses."
+      },
+      {
+        "slug": "escape-road-2",
+        "reason": "Explore the sequel with additional controls and vehicles."
+      },
+      {
+        "slug": "escape-road-3",
+        "reason": "Try the expanded character and vehicle progression."
+      },
+      {
+        "slug": "escape-road-city",
+        "reason": "Discover a city-focused driving variant."
+      },
+      {
+        "slug": "escape-road-city-2",
+        "reason": "Explore the City sequel with additional movement options."
       }
     ]
   },
@@ -1253,6 +1281,10 @@
       {
         "slug": "moto-x3m-3",
         "reason": "Explore the summer-themed motorcycle challenge."
+      },
+      {
+        "slug": "escape-road-city-2",
+        "reason": "Try a different arcade driving format with vehicle changes."
       }
     ]
   },
@@ -2435,6 +2467,494 @@
       {
         "slug": "slope-rider",
         "reason": "Switch to a winter-themed downhill runner."
+      }
+    ]
+  },
+  {
+    "slug": "escape-road-2",
+    "name": "Escape Road 2",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/escape-road-2",
+    "seo_title": "Escape Road 2 Unblocked – Play City Chase Online",
+    "h1": "Escape Road 2 Unblocked – Play City Chase Online",
+    "description": "Play Escape Road 2 online. Explore a fictional city chase, unlock vehicles, learn the driving controls and aim for a longer arcade run.",
+    "tagline": "A new city-driving challenge with more vehicles and expanded controls.",
+    "thumbnail": "assets/images/escape-road-2.webp",
+    "controls": [
+      {
+        "keys": "WASD / Arrows",
+        "action": "Control the vehicle."
+      },
+      {
+        "keys": "Shift",
+        "action": "Activate nitro."
+      },
+      {
+        "keys": "F",
+        "action": "Use the sudden-brake control."
+      },
+      {
+        "keys": "E",
+        "action": "Use the alternative-route action as shown in the game."
+      },
+      {
+        "keys": "Space",
+        "action": "Enter or exit the car."
+      },
+      {
+        "keys": "R / P",
+        "action": "Restart or pause."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Arcade driving"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      },
+      {
+        "label": "Objective",
+        "value": "Improve your survival score"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Escape Road 2?",
+        "paragraphs": [
+          "Escape Road 2 is a fictional arcade driving game built around a city chase. You control a vehicle while the game generates traffic, obstacles and pursuing computer-controlled cars. Its survival-based scoring makes each attempt an opportunity to improve on the previous one.",
+          "Compared with the original Escape Road, this edition adds more vehicle variety and actions such as nitro, braking and leaving the car. Those extra controls give players more ways to interact with the game's simulated city."
+        ]
+      },
+      {
+        "heading": "How to play Escape Road 2",
+        "paragraphs": [
+          "Open the game window above and use the keyboard controls displayed by the player. WASD or the arrow keys control your vehicle. Shift activates nitro, F is the documented brake input, and the spacebar lets your character enter or exit a vehicle.",
+          "R restarts the game, P pauses it, and M toggles game sound. The documented edition also supports touchscreen inputs. Check the game menu if the actual control layout differs."
+        ]
+      },
+      {
+        "heading": "Vehicle unlocks and game progression",
+        "paragraphs": [
+          "The vehicle collection is an important part of the sequel. Available cars can offer different handling, speed and durability characteristics. Explore the game's selection menu to see what is already unlocked and what rewards are available.",
+          "A higher survival rating is a useful personal benchmark. Try different vehicles in short practice runs and compare how comfortable their controls feel."
+        ]
+      },
+      {
+        "heading": "Tips for learning the arcade controls",
+        "bullets": [
+          "Familiarize yourself with the basic steering keys before attempting extra actions.",
+          "Practice braking and nitro separately to understand their in-game effects.",
+          "Read the game's prompts before using a new interaction.",
+          "Use the pause and restart options to take breaks or practice a fresh run."
+        ]
+      },
+      {
+        "heading": "Escape Road 2 compared with other editions",
+        "paragraphs": [
+          "The original Escape Road is a simpler entry point. Escape Road 2 expands the driving controls and vehicle options, while Escape Road 3 adds more movement types and progression systems. The City editions provide other variations on the arcade driving theme."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the objective of Escape Road 2?",
+        "a": "Aim to achieve a longer survival run and improve your in-game score in the fictional city."
+      },
+      {
+        "q": "How do you control the car?",
+        "a": "Use WASD or the arrow keys."
+      },
+      {
+        "q": "Which key activates nitro?",
+        "a": "The documented nitro input is Shift."
+      },
+      {
+        "q": "Can you leave the vehicle?",
+        "a": "The documented version uses Space to enter or exit a car."
+      },
+      {
+        "q": "Does Escape Road 2 support mobile?",
+        "a": "The game listing describes touch input. Actual compatibility depends on the device and player."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "escape-road",
+        "reason": "Start with the original arcade driving game."
+      },
+      {
+        "slug": "escape-road-3",
+        "reason": "Explore the sequel's expanded progression and movement options."
+      },
+      {
+        "slug": "escape-road-city",
+        "reason": "Try the city-driving variant."
+      },
+      {
+        "slug": "escape-road-city-2",
+        "reason": "Explore another city edition with character movement."
+      },
+      {
+        "slug": "drift-hunters",
+        "reason": "Switch to a score-based driving simulator."
+      }
+    ]
+  },
+  {
+    "slug": "escape-road-3",
+    "name": "Escape Road 3",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/escape-road-3",
+    "seo_title": "Escape Road 3 Unblocked – Play the Driving Game",
+    "h1": "Escape Road 3 Unblocked – Play the Driving Game",
+    "description": "Play Escape Road 3 online. Explore a fictional driving adventure, discover different vehicle types, character loadouts and mini-game rewards.",
+    "tagline": "Explore a broader driving adventure with vehicles, characters and special items.",
+    "thumbnail": "assets/images/escape-road-3.webp",
+    "controls": [
+      {
+        "keys": "WASD",
+        "action": "Move and drive."
+      },
+      {
+        "keys": "Space",
+        "action": "Enter or exit a vehicle."
+      },
+      {
+        "keys": "F",
+        "action": "Activate the selected special item."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Arcade driving and survival"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      },
+      {
+        "label": "Progression",
+        "value": "Vehicles, characters and rewards"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Escape Road 3?",
+        "paragraphs": [
+          "Escape Road 3 expands the fictional city-chase game into a wider arcade adventure. Instead of restricting gameplay to one car, the game includes different ways to move through its simulated environments. Boats, planes and gliders are among the vehicle types described for this edition.",
+          "The game also includes character selection and special items. Its progression system gives players reasons to explore new setups between attempts, beyond simply aiming for a higher score."
+        ]
+      },
+      {
+        "heading": "How to play Escape Road 3",
+        "paragraphs": [
+          "Start with the controls in the game window. WASD handles movement and driving, Space is used to enter or leave vehicles, and F activates the selected special item. Consult the on-screen instructions when switching to a different vehicle or movement mode.",
+          "The game presents a range of virtual obstacles and changing environments. Take time to become comfortable with its controls and menus before attempting a longer run."
+        ]
+      },
+      {
+        "heading": "Characters, special items and rewards",
+        "paragraphs": [
+          "Before a run, explore the character, vehicle and item choices offered in the game menu. Characters have their own attributes, so their selection can change how a session feels. The game's mini-games offer another way to earn rewards and unlock upgrades.",
+          "Use the selection screens to compare available choices. A new reward is a chance to learn a different play style rather than a guarantee of a better score."
+        ]
+      },
+      {
+        "heading": "Learning the expanded mechanics",
+        "bullets": [
+          "Start with the basic WASD layout and test each game action separately.",
+          "Read item descriptions in the menu before selecting a loadout.",
+          "Use mini-games to discover how the reward system works.",
+          "Compare different character and vehicle choices over several attempts."
+        ]
+      },
+      {
+        "heading": "What is different from Escape Road 2?",
+        "paragraphs": [
+          "Escape Road 3 places more emphasis on varied vehicle types, selectable characters and rewards from additional activities. Escape Road 2 remains a useful choice for players who prefer a more focused arcade driving experience. Both are distinct entries in the series."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the controls in Escape Road 3?",
+        "a": "Use WASD for movement, Space to enter or exit vehicles and F for the special item."
+      },
+      {
+        "q": "Are there vehicles other than cars?",
+        "a": "Yes. The game description lists boats, planes and gliders."
+      },
+      {
+        "q": "Do characters have different attributes?",
+        "a": "Yes. The game includes characters with different stats."
+      },
+      {
+        "q": "What are mini-games for?",
+        "a": "They can provide rewards and unlocks within the game's progression system."
+      },
+      {
+        "q": "Is Escape Road 3 a separate game?",
+        "a": "Yes. It is a different edition from Escape Road and Escape Road 2."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "escape-road-2",
+        "reason": "Compare the previous edition's driving mechanics."
+      },
+      {
+        "slug": "escape-road",
+        "reason": "Return to the original city arcade challenge."
+      },
+      {
+        "slug": "escape-road-city-2",
+        "reason": "Try another variation with movement beyond driving."
+      },
+      {
+        "slug": "escape-road-city",
+        "reason": "Explore a city-focused score challenge."
+      },
+      {
+        "slug": "drift-hunters",
+        "reason": "Try a driving game centered on drift scoring."
+      }
+    ]
+  },
+  {
+    "slug": "escape-road-city",
+    "name": "Escape Road City",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/escape-road-city",
+    "seo_title": "Escape Road City Unblocked – Play the City Driving Game",
+    "h1": "Escape Road City Unblocked – Play the City Driving Game",
+    "description": "Play Escape Road City online. Explore a fictional traffic-filled city, practice arcade steering, unlock cars and challenge your best score.",
+    "tagline": "A city-driving score challenge with traffic, obstacles and unlockable cars.",
+    "thumbnail": "assets/images/escape-road-city.webp",
+    "controls": [
+      {
+        "keys": "Arrow keys",
+        "action": "Use the steering controls shown in the game; confirm the key layout on its start screen."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "City arcade driving"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      },
+      {
+        "label": "Objective",
+        "value": "Improve distance and score"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Escape Road City?",
+        "paragraphs": [
+          "Escape Road City is a fictional arcade racing game set on traffic-filled streets. The game challenges you to control a moving car while navigating a changing urban layout. The focus is not on a conventional race with numbered laps, but on how long you can keep the virtual run going.",
+          "This edition offers unlockable vehicles with different characteristics. Players can use each attempt to become more familiar with the handling and track their personal improvement."
+        ]
+      },
+      {
+        "heading": "How to play Escape Road City",
+        "paragraphs": [
+          "Load the game above and check the control instructions in the player before starting. Browser listings commonly describe arrow-key steering for this game. The exact key layout may differ between releases, so the embedded player's instructions take precedence.",
+          "Once the session begins, focus on learning the vehicle's responsiveness. Watch the screen carefully and make deliberate steering inputs as the fictional environment changes."
+        ]
+      },
+      {
+        "heading": "Vehicles and high-score progression",
+        "paragraphs": [
+          "The game includes a selection of cars with different handling and performance. The vehicle selection menu is the best place to review your available options and unlock requirements.",
+          "Your score is useful for comparing attempts. Start with a familiar car, then try another option to see whether its handling suits your play style."
+        ]
+      },
+      {
+        "heading": "Tips for getting used to the game",
+        "bullets": [
+          "Check the start-screen instructions instead of assuming every edition has the same keys.",
+          "Begin with short attempts to get a feel for vehicle movement.",
+          "Use a comfortable screen size so the game interface is easy to read.",
+          "Compare scores with your own previous runs rather than rushing to master every car."
+        ]
+      },
+      {
+        "heading": "Escape Road City vs Escape Road City 2",
+        "paragraphs": [
+          "Escape Road City provides a traffic-filled city driving challenge. City 2 expands the concept with more interaction outside a car and additional movement options. If you prefer a straightforward vehicle-focused run, start here before exploring the sequel."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the goal of Escape Road City?",
+        "a": "Improve your score and distance in the game's fictional city-driving challenge."
+      },
+      {
+        "q": "Can I unlock other cars?",
+        "a": "Yes. The game includes unlockable cars with different performance characteristics."
+      },
+      {
+        "q": "Does Escape Road City use keyboard controls?",
+        "a": "Arrow-key steering is described for browser editions. Confirm the exact layout in the embedded player."
+      },
+      {
+        "q": "Is City 2 a separate game?",
+        "a": "Yes. Escape Road City 2 has its own entry and additional gameplay mechanics."
+      },
+      {
+        "q": "Why isn't the game loading?",
+        "a": "Click Reload, refresh the page and check your browser or connection. Game availability can vary."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "escape-road-city-2",
+        "reason": "Compare the follow-up with expanded movement options."
+      },
+      {
+        "slug": "escape-road",
+        "reason": "Try the original driving challenge."
+      },
+      {
+        "slug": "escape-road-2",
+        "reason": "Explore the edition with additional driving actions."
+      },
+      {
+        "slug": "escape-road-3",
+        "reason": "Try the sequel's character and vehicle progression."
+      },
+      {
+        "slug": "drift-boss",
+        "reason": "Try a simpler one-button driving game."
+      }
+    ]
+  },
+  {
+    "slug": "escape-road-city-2",
+    "name": "Escape Road City 2",
+    "category": "racing",
+    "status": "published",
+    "embed_url": "https://www.twoplayergames.org/embed/escape-road-city-2",
+    "seo_title": "Escape Road City 2 Unblocked – Play the City Chase Game",
+    "h1": "Escape Road City 2 Unblocked – Play the City Chase Game",
+    "description": "Play Escape Road City 2 online. Explore a fictional city driving game with vehicle changes, swimming, parachutes and unlockable cars.",
+    "tagline": "A city arcade sequel with more ways to move and more vehicles to discover.",
+    "thumbnail": "assets/images/escape-road-city-2.webp",
+    "controls": [
+      {
+        "keys": "WASD / Arrows",
+        "action": "Control your movement and car."
+      },
+      {
+        "keys": "Space",
+        "action": "Exit or enter vehicles as shown by the game."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "City arcade driving and survival"
+      },
+      {
+        "label": "Mode",
+        "value": "Single player"
+      },
+      {
+        "label": "Progression",
+        "value": "Unlockable vehicles"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is Escape Road City 2?",
+        "paragraphs": [
+          "Escape Road City 2 broadens the fictional urban driving experience found in the City edition. Players can move outside the car, change vehicles and interact with more of the simulated environment. The game's description also includes swimming and airborne parachute movement.",
+          "The focus remains a survival score. In between sessions, the vehicle collection provides a separate progression goal for players who enjoy discovering new cars."
+        ]
+      },
+      {
+        "heading": "How to play Escape Road City 2",
+        "paragraphs": [
+          "Start in the browser player and consult the game menu. The arrow keys or WASD are the documented movement controls, while Space is used for vehicle entry and exit. Follow prompts inside the game for other interactions and equipment.",
+          "Touch input is described for this edition too. On a smaller device, look for the on-screen controls rather than relying on a desktop keyboard layout."
+        ]
+      },
+      {
+        "heading": "What has changed in the City sequel?",
+        "paragraphs": [
+          "City 2 adds more character movement and interaction to the driving game. The expanded movement options make it distinct from the earlier City entry, although both share the city setting and score-based structure.",
+          "The game includes additional cars and a vehicle selection system. Explore the game's menu to check the available rewards before beginning another run."
+        ]
+      },
+      {
+        "heading": "Tips for learning City 2",
+        "bullets": [
+          "Get familiar with steering before experimenting with character movement.",
+          "Use the game's on-screen prompts for different actions.",
+          "Explore the vehicle menu between sessions to understand unlocks.",
+          "Set a personal score target and focus on gradual improvement."
+        ]
+      },
+      {
+        "heading": "Which Escape Road game should you try next?",
+        "paragraphs": [
+          "If you enjoy the original City format, Escape Road City provides a simpler starting point. Escape Road 2 offers a separate sequel with its own driving controls. Escape Road 3 has broader vehicle types and character-based progression for players interested in more systems."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you leave the car in Escape Road City 2?",
+        "a": "Yes. The documented version uses Space for vehicle entry and exit."
+      },
+      {
+        "q": "Does it include swimming and parachutes?",
+        "a": "Yes. Those movement options are listed for this edition."
+      },
+      {
+        "q": "Which keyboard controls are used?",
+        "a": "WASD or arrow keys handle movement; check the in-game prompts for other actions."
+      },
+      {
+        "q": "Can you unlock more vehicles?",
+        "a": "Yes. The game contains unlockable vehicles."
+      },
+      {
+        "q": "Can I play on a phone?",
+        "a": "The game is described as supporting touch controls. Actual availability depends on the browser and embedded player."
+      }
+    ],
+    "related_editorial": [
+      {
+        "slug": "escape-road-city",
+        "reason": "Try the earlier city-focused edition."
+      },
+      {
+        "slug": "escape-road-3",
+        "reason": "Discover a different edition with additional movement types."
+      },
+      {
+        "slug": "escape-road-2",
+        "reason": "Compare the other sequel's driving controls."
+      },
+      {
+        "slug": "escape-road",
+        "reason": "Return to the original game."
+      },
+      {
+        "slug": "drive-mad-2",
+        "reason": "Try a physics-based driving course with a different goal."
       }
     ]
   }
